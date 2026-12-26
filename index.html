@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HKMetaFlow Pro v3.0 — AI Microstock Metadata Generator &amp; XMP Embedder</title>
-  <meta name="description" content="HKMetaFlow Pro v3.0 automatically generates rejection-free SEO titles, descriptions, and single-word keywords for Adobe Stock, Shutterstock, iStock, Freepik &amp; Vecteezy — with verified 5-Star XMP embedding for EPS, AI, SVG, JPG, PNG &amp; MP4." />
+  <title>HKMetaFlow Pro v3.1 — Unlimited AI Microstock Metadata Generator &amp; XMP Embedder</title>
+  <meta name="description" content="HKMetaFlow Pro v3.1 — Unlimited microstock metadata generator with 5 Free Gmail API Auto-Switch, Pro Anti-Rejection SEO, and verified 5-Star EXIF/IPTC/XMP embedding for JPG, PNG, EPS, AI, SVG, MP4, MOV &amp; MKV across Adobe Stock, Shutterstock, iStock, Freepik/Magnific &amp; Vecteezy." />
   <meta name="keywords" content="HKMetaFlow Pro, microstock metadata generator, Adobe Stock CSV generator, Shutterstock metadata tool, EPS XMP embedder, AI keyword generator, Hridoy Khan" />
   <meta name="author" content="Hridoy Khan" />
   <link rel="canonical" href="https://hridoykhan-hkmetaflow.github.io/hkmetaflow/" />
@@ -13,8 +13,8 @@
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://hridoykhan-hkmetaflow.github.io/hkmetaflow/" />
-  <meta property="og:title" content="HKMetaFlow Pro v3.0 — Universal Microstock Metadata Engine" />
-  <meta property="og:description" content="Generate clean SEO metadata, 5 marketplace CSVs &amp; 5-Star XMP embedded files for EPS, AI, SVG, JPG, PNG &amp; MP4. 100 Free Files + 1 Month FREE Active Key for First-Time Users!" />
+  <meta property="og:title" content="HKMetaFlow Pro v3.1 — Unlimited AI Microstock Metadata &amp; Anti-Rejection SEO Engine" />
+  <meta property="og:description" content="ক্রেডিট শেষ হওয়ার ভয় ছাড়াই ৫টি ফ্রি Gmail API দিয়ে আনলিমিটেড ফাইল! JPG, PNG, EPS, AI, SVG, MP4, MOV &amp; MKV সাপোর্ট। 1 Month ৳150, 1 Year ৳800, Lifetime ৳2,000 + ফ্রি API ও মাইক্রোস্টক সাপোর্ট!" />
   <meta property="og:image" content="https://hridoykhan-hkmetaflow.github.io/hkmetaflow/app-home.png" />
 
   <!-- Schema.org JSON-LD -->
@@ -23,13 +23,13 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "HKMetaFlow Pro",
-    "softwareVersion": "3.0",
+    "softwareVersion": "3.1",
     "operatingSystem": "Windows",
     "applicationCategory": "DesignApplication",
     "author": { "@type": "Person", "name": "Hridoy Khan" },
     "offers": {
       "@type": "Offer",
-      "price": "250",
+      "price": "150",
       "priceCurrency": "BDT"
     },
     "url": "https://hridoykhan-hkmetaflow.github.io/hkmetaflow/"
@@ -38,7 +38,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
   <style>
     :root {
@@ -62,7 +62,7 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Inter', 'Hind Siliguri', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       background: radial-gradient(circle at 20% 0%, rgba(5, 150, 105, 0.14), transparent 45%),
                   radial-gradient(circle at 85% 10%, rgba(212, 175, 55, 0.10), transparent 40%),
                   var(--bg);
@@ -713,6 +713,92 @@
     }
     .toast.show { transform: translateY(0); opacity: 1; }
 
+
+    /* 5-Slot & Anti-Rejection Spotlight + Support Promise */
+    .spotlight-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .spotlight-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 24px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .spotlight-card:hover { transform: translateY(-3px); }
+    .spotlight-card.em-card {
+      border-color: rgba(52, 211, 153, 0.45);
+      background: linear-gradient(180deg, rgba(5, 150, 105, 0.11), var(--card) 55%);
+    }
+    .spotlight-card.gd-card {
+      border-color: rgba(212, 175, 55, 0.45);
+      background: linear-gradient(180deg, rgba(212, 175, 55, 0.11), var(--card) 55%);
+    }
+    .spot-pill {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.03em;
+    }
+    .spot-pill.em { background: rgba(5, 150, 105, 0.22); color: var(--emerald-bright); border: 1px solid rgba(52, 211, 153, 0.4); }
+    .spot-pill.gd { background: rgba(212, 175, 55, 0.18); color: var(--gold-soft); border: 1px solid rgba(212, 175, 55, 0.4); }
+    .spotlight-card h3 {
+      font-size: 1.22rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
+    .spotlight-card p {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      margin-bottom: 14px;
+    }
+    .support-panel {
+      background: linear-gradient(135deg, rgba(5, 150, 105, 0.14), rgba(18, 28, 39, 0.96) 52%, rgba(212, 175, 55, 0.12));
+      border: 1.5px solid rgba(52, 211, 153, 0.42);
+      border-radius: 18px;
+      padding: 30px 26px;
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.35);
+    }
+    .support-cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 22px;
+    }
+    .support-subcard {
+      background: rgba(7, 12, 18, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .support-subcard h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--gold-soft);
+      margin-bottom: 8px;
+    }
+    .support-subcard p {
+      font-size: 0.9rem;
+      color: #CBD5E1;
+      margin-bottom: 12px;
+    }
+    .support-footer-row {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
     /* Responsive */
     @media (max-width: 1020px) {
       .pricing-grid { grid-template-columns: repeat(2, 1fr); }
@@ -722,7 +808,7 @@
     @media (max-width: 760px) {
       nav.nav-links { display: none; }
       .stats-grid { grid-template-columns: repeat(2, 1fr); }
-      .pricing-grid, .feat-grid, .faq-grid { grid-template-columns: 1fr; }
+      .pricing-grid, .feat-grid, .faq-grid, .spotlight-grid, .support-cards { grid-template-columns: 1fr; }
       .hero { padding-top: 40px; }
     }
   </style>
@@ -731,11 +817,11 @@
 
   <!-- Top Limited-Time Offer Banner -->
   <div class="offer-bar">
-    🎁 New User Offer: <span class="hl">100 Free Files + 1 Month FREE Active Key</span> (WhatsApp SMS) &nbsp;•&nbsp;
-    1 Month <span class="hl">৳250</span> &nbsp;•&nbsp;
-    1 Year <span style="text-decoration:line-through;opacity:0.75;">৳1,200</span> <span class="hl">৳1,000</span> &nbsp;•&nbsp;
-    Lifetime <span class="hl">৳2,000</span>
-    <a href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20am%20a%20new%20user%20and%20want%20to%20claim%20my%201%20Month%20FREE%20Active%20License%20Key%20for%20HKMetaFlow%20Pro%20v3.0." target="_blank" rel="noopener">Claim Free Key</a>
+    🚀 <strong>v3.1 New Offer:</strong> <span class="hl">100 Free Files + 1 Month FREE Key</span> (New Users) &nbsp;•&nbsp;
+    1 Month <span class="hl">৳150</span> &nbsp;•&nbsp;
+    1 Year <span style="text-decoration:line-through;opacity:0.75;">৳1,200</span> <span class="hl">৳800</span> &nbsp;•&nbsp;
+    👑 Lifetime <span class="hl">৳2,000</span> (Unlimited Files!)
+    <a href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20am%20a%20new%20user%20and%20want%20to%20claim%20my%201%20Month%20FREE%20Active%20License%20Key%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">Claim Free Key</a>
   </div>
 
   <!-- Navbar -->
@@ -745,24 +831,26 @@
         <img src="logo.png" alt="HKMetaFlow Pro Logo" />
         <div>
           <div class="brand-title">HKMetaFlow Pro</div>
-          <div class="brand-sub">v3.0 • by Hridoy Khan</div>
+          <div class="brand-sub">v3.1 • by Hridoy Khan</div>
         </div>
       </a>
 
       <nav class="nav-links">
         <a href="#preview">App Preview</a>
         <a href="#demo">Video Demo</a>
+        <a href="#unlimited-seo">5-Slot &amp; SEO</a>
         <a href="#features">Features</a>
         <a href="#pricing">Offers &amp; Pricing</a>
+        <a href="#support">Microstock Support</a>
         <a href="#faq">FAQ</a>
       </nav>
 
       <div class="nav-actions">
-        <a class="btn btn-wa btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20to%20know%20about%20HKMetaFlow%20Pro%20v3.0." target="_blank" rel="noopener">
+        <a class="btn btn-wa btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20to%20know%20about%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
           WhatsApp
         </a>
-        <a class="btn btn-primary btn-sm dl-trigger" href="https://www.dropbox.com/scl/fi/p7tvgb4mi853bxmd62v7p/HKMetaFlow_Pro_v3.0_Setup.exe?rlkey=nelzzny7yxacoercmovjm44k9&st=m1ff0lfv&dl=1">
-          Download v3.0
+        <a class="btn btn-primary btn-sm dl-trigger" href="https://www.dropbox.com/scl/fi/6zixcs1uv0mgbjo009pun/HKMetaFlow_Pro_v3.1_Setup.exe?rlkey=44a3dz8knemff5c9lo4cqtbaj&st=40x0hi7v&dl=1">
+          Download v3.1
         </a>
       </div>
     </div>
@@ -773,23 +861,22 @@
     <div class="container">
       <div class="hero-badge">
         <span class="dot"></span>
-        New Release: HKMetaFlow Pro v3.0 — Pro Anti-Rejection SEO Engine
+        New Release: HKMetaFlow Pro v3.1 — 5-Slot Unlimited API &amp; Anti-Rejection SEO
       </div>
 
       <h1>
-        Zero-Rejection Microstock Metadata &amp; <span class="accent">5-Star XMP Embedding</span> in One Click
+        Unlimited Microstock Metadata &amp; <span class="accent">Anti-Rejection SEO</span> in One Click
       </h1>
 
       <p class="lead">
-        Visually analyze your <strong>EPS, AI, SVG, JPG, PNG &amp; MP4</strong> files to generate commercial titles,
-        clean single-word keywords, and ready-to-upload CSVs for <strong>Adobe Stock, Shutterstock, iStock, Freepik &amp; Vecteezy</strong> — with automatic 5-Star XMP embedding.
+        ক্রেডিট শেষ হওয়ার ভয় ছাড়াই <strong>৫টি ফ্রি Gmail API</strong> দিয়ে <strong>আনলিমিটেড ফাইল</strong> প্রসেস করুন! Visually analyze <strong>JPG, PNG, EPS, AI, SVG, MP4, MOV &amp; MKV</strong> files for <strong>Adobe Stock, Shutterstock, Freepik/Magnific, iStock &amp; Vecteezy</strong> — with verified <strong>5-Star EXIF/IPTC/XMP</strong> embedding.
       </p>
 
       <div class="hero-cta">
-        <a class="btn btn-primary dl-trigger" href="https://www.dropbox.com/scl/fi/p7tvgb4mi853bxmd62v7p/HKMetaFlow_Pro_v3.0_Setup.exe?rlkey=nelzzny7yxacoercmovjm44k9&st=m1ff0lfv&dl=1">
-          ⬇ Download v3.0 (100 Free Files)
+        <a class="btn btn-primary dl-trigger" href="https://www.dropbox.com/scl/fi/6zixcs1uv0mgbjo009pun/HKMetaFlow_Pro_v3.1_Setup.exe?rlkey=44a3dz8knemff5c9lo4cqtbaj&st=40x0hi7v&dl=1">
+          ⬇ Download v3.1 (100 Free Files)
         </a>
-        <a class="btn btn-wa" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20am%20a%20new%20user%20and%20want%20to%20claim%20my%201%20Month%20FREE%20Active%20License%20Key%20for%20HKMetaFlow%20Pro%20v3.0." target="_blank" rel="noopener">
+        <a class="btn btn-wa" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20am%20a%20new%20user%20and%20want%20to%20claim%20my%201%20Month%20FREE%20Active%20License%20Key%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
           🎁 Claim 1 Month FREE Key (WhatsApp)
         </a>
         <a class="btn btn-outline" href="#demo">
@@ -798,7 +885,7 @@
       </div>
 
       <div class="hero-meta">
-        Direct Installer: <strong>HKMetaFlow_Pro_v3.0_Setup.exe</strong> &nbsp;•&nbsp; Size: <strong>113 MB</strong> &nbsp;•&nbsp; <strong>100 Free Files + 1 Month FREE Active Key</strong> for First-Time Users
+        Direct Installer: <strong>HKMetaFlow_Pro_v3.1_Setup.exe</strong> &nbsp;•&nbsp; <strong>8 Formats (JPG/PNG/EPS/AI/SVG/MP4/MOV/MKV)</strong> &nbsp;•&nbsp; <strong>Zero Credit Limit</strong> &nbsp;•&nbsp; Free API &amp; Microstock Support
       </div>
 
       <!-- Live Visitor & Download Counter Stats Bar -->
@@ -823,9 +910,9 @@
 
       <div class="market-strip">
         <div class="market-pill"><span>●</span> Adobe Stock</div>
-        <div class="market-pill"><span>●</span> Shutterstock</div>
+        <div class="market-pill"><span>●</span> Shutterstock (JPG Smart)</div>
         <div class="market-pill"><span>●</span> iStock / Getty</div>
-        <div class="market-pill"><span>●</span> Freepik</div>
+        <div class="market-pill"><span>●</span> Freepik / Magnific (New ;)</div>
         <div class="market-pill"><span>●</span> Vecteezy</div>
       </div>
     </div>
@@ -843,11 +930,11 @@
       <div class="showcase-grid">
         <div class="shot-card">
           <div class="shot-top">
-            <div class="shot-title">1. HKMetaFlow Pro v3.0 — Main Dashboard</div>
+            <div class="shot-title">1. HKMetaFlow Pro v3.1 — Main Dashboard</div>
             <div class="shot-badge">5 Gmail API Slots</div>
           </div>
-          <div class="shot-img-wrap" onclick="openLightbox('app-home.png', 'HKMetaFlow Pro v3.0 Main Dashboard')">
-            <img src="app-home.png" alt="HKMetaFlow Pro v3.0 Main Application Interface" loading="lazy" />
+          <div class="shot-img-wrap" onclick="openLightbox('app-home.png', 'HKMetaFlow Pro v3.1 Main Dashboard')">
+            <img src="app-home.png" alt="HKMetaFlow Pro v3.1 Main Application Interface" loading="lazy" />
           </div>
           <div class="shot-caption">
             Manage 5 isolated Gmail API keys with auto-switching, custom AI commands, Resume Mode, 5 marketplace CSV exports, and 1-click 5-Star XMP metadata embedding.
@@ -859,8 +946,8 @@
             <div class="shot-title">2. Cloud License &amp; Hardware ID Manager</div>
             <div class="shot-badge">Instant Activation</div>
           </div>
-          <div class="shot-img-wrap" onclick="openLightbox('license-home.png', 'HKMetaFlow Pro v3.0 Online License Manager')">
-            <img src="license-home.png" alt="HKMetaFlow Pro v3.0 Cloud License Activation Window" loading="lazy" />
+          <div class="shot-img-wrap" onclick="openLightbox('license-home.png', 'HKMetaFlow Pro v3.1 Online License Manager')">
+            <img src="license-home.png" alt="HKMetaFlow Pro v3.1 Cloud License Activation Window" loading="lazy" />
           </div>
           <div class="shot-caption">
             Hardware-bound Machine ID stays identical even after reinstalling Windows. Activate Monthly, Yearly, or Lifetime keys online in seconds with direct WhatsApp support.
@@ -876,7 +963,7 @@
       <div class="sec-head">
         <div class="sec-tag">Live Video Tutorial</div>
         <h2>See HKMetaFlow Pro in Action</h2>
-        <p>Watch the full workflow — from folder selection and API setup to verified CSVs and embedded EPS/MP4 metadata.</p>
+        <p>Watch the full workflow — from folder selection and API setup to verified CSVs and embedded JPG/PNG/EPS/AI/SVG &amp; MP4/MOV/MKV metadata.</p>
       </div>
 
       <div class="video-shell">
@@ -899,50 +986,91 @@
     </div>
   </section>
 
+  <!-- 5-Slot Unlimited API & Anti-Rejection SEO Spotlight -->
+  <section id="unlimited-seo">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-tag">5-Slot Unlimited Power &amp; Pro SEO</div>
+        <h2>ক্রেডিট শেষ হওয়ার ভয় ছাড়াই আনলিমিটেড ফাইল + Anti-Rejection SEO</h2>
+        <p>অন্য টুলে ক্রেডিট শেষ হলেই আবার টাকা দিতে হয় — কিন্তু HKMetaFlow Pro v3.1-এ ৫টি ফ্রি Gmail API দিয়ে আনলিমিটেড ফাইল প্রসেস করতে পারবেন নিশ্চিন্তে।</p>
+      </div>
+
+      <div class="spotlight-grid">
+        <div class="spotlight-card em-card">
+          <span class="spot-pill em">⚡ ZERO CREDIT EXPIRY • UNLIMITED FILES</span>
+          <h3>৫-স্লট ফ্রি Gmail API Auto-Switch — আনলিমিটেড মেটাডেটা!</h3>
+          <p>
+            কোনো ক্রেডিট কাউন্টার বা ফাইল লিমিট নেই। আপনার ৫টি ফ্রি Gmail API Key একবার বসিয়ে রাখলেই প্রতিদিন হাজার হাজার ফাইল প্রসেস করতে পারবেন এক টাকাও বাড়তি খরচ ছাড়া।
+          </p>
+          <ul class="plan-list" style="margin-bottom:0;">
+            <li><strong>Smart Auto-Switch:</strong> ১ নম্বর API-এর ডেইলি লিমিট শেষ হলেই অ্যাপ নিজে থেকেই ২ → ৩ → ৪ → ৫ নম্বর স্লটে চলে যায়।</li>
+            <li><strong>1-Click Get Key:</strong> প্রতিটি স্লটের পাশে আলাদা ব্রাউজার লগইন বাটন—সহজেই ৫টি ফ্রি API Key তৈরি করা যায়।</li>
+            <li><strong>Resume Mode (0 API Waste):</strong> মাঝপথে বন্ধ হলেও পরেরবার বাকি ফাইল থেকেই শুরু হয়, আগের ডেটা থেকে ০ API খরচে JPG এম্বেড হয়।</li>
+            <li><strong>API Key বানাতে না পারলেও সাহায্য করা হবে:</strong> WhatsApp-এ মেসেজ দিলেই আমরাই ফ্রি গাইড করে সেটআপ করে দেব।</li>
+          </ul>
+        </div>
+
+        <div class="spotlight-card gd-card">
+          <span class="spot-pill gd">🎯 PRO ANTI-REJECTION SEO ENGINE</span>
+          <h3>মাইক্রোস্টক র‍্যাঙ্কিং-ভিত্তিক Anti-Rejection SEO Validator</h3>
+          <p>
+            ভুল ট্যাগ বা স্প্যাম কিওয়ার্ডে যেন ফাইল রিজেক্ট না হয়—সেজন্য v3.1-এ রয়েছে কঠোর Python কোয়ালিটি গেট, যা প্রতিটি টাইটেল, ট্যাগ ও ক্যাটাগরি ১০০% নিখুঁত করে।
+          </p>
+          <ul class="plan-list" style="margin-bottom:0;">
+            <li><strong>Top-10 Subject-First Weight:</strong> ছবির আসল সাবজেক্ট ও বায়ার কিওয়ার্ড প্রথম ১০টি পজিশনে বসে, জেনেরিক শব্দ (vector, icon, set) যায় শেষে।</li>
+            <li><strong>Zero Rejection Guard:</strong> 2D ভেক্টরে ভুয়া 3D ট্যাগ ব্লক, Trademark ব্লক, জোড়া শব্দ স্প্লিট ও ডুপ্লিকেট রুট অটো বাদ দেয়।</li>
+            <li><strong>Anti-Cannibalization Memory:</strong> একই ফোল্ডারে অনেক সিমিলার আইকন থাকলেও প্রতিটি ফাইলে ইউনিক টাইটেল তৈরি করে।</li>
+            <li><strong>Direct 5-Star EXIF/IPTC/XMP Embed:</strong> JPG, PNG, EPS, AI, SVG ও ভিডিওর ভেতর সরাসরি ৫-স্টারসহ টাইটেল-ট্যাগ এম্বেড ও ভেরিফাই করে।</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Pro Features Section -->
   <section id="features">
     <div class="container">
       <div class="sec-head">
-        <div class="sec-tag">What’s New in v3.0</div>
+        <div class="sec-tag">What’s New in v3.1</div>
         <h2>Engineered for Higher Acceptance &amp; Better Stock Rankings</h2>
-        <p>Every rule inside v3.0 is built to prevent spam rejections and maximize search discoverability.</p>
+        <p>Every rule inside v3.1 is built to prevent spam rejections, embed cleanly into all 8 formats, and maximize stock search rankings.</p>
       </div>
 
       <div class="feat-grid">
         <div class="feat-card">
           <div class="feat-icon">🎯</div>
           <h3>Pro Anti-Rejection SEO Validator</h3>
-          <p>Automatically splits joined compound words, removes word-family duplicates, blocks trademarks &amp; false 3D terms on 2D vectors, and ranks your top 10 subject keywords first.</p>
+          <p>Splits joined compound words, removes word-family duplicates, blocks trademarks &amp; false 3D terms on 2D vectors, and ranks your top 10 literal subject keywords first.</p>
         </div>
 
         <div class="feat-card">
           <div class="feat-icon">⭐</div>
-          <h3>Verified 5-Star XMP Embedding</h3>
-          <p>Writes Title, Description, Keywords &amp; 5-Star Rating directly inside EPS 10, AI, SVG, JPG, PNG, and MP4 files — and verifies every file immediately after writing.</p>
+          <h3>Bulletproof 5-Star JPG/PNG/EPS Embed</h3>
+          <p>Writes Title, Description, Keywords &amp; 5-Star Rating directly into JPG (EXIF + Windows Details + IPTC + XMP), PNG, EPS, AI, SVG &amp; videos — even pairing EPS+JPG with just 1 API call.</p>
         </div>
 
         <div class="feat-card">
           <div class="feat-icon">🔑</div>
-          <h3>5 Isolated Gmail API Slots</h3>
-          <p>Use up to 5 free Gemini API keys with dedicated browser login slots. When one key hits its daily quota, HKMetaFlow automatically switches to the next key without stopping.</p>
+          <h3>5 Free Gmail API Auto-Switch (Unlimited)</h3>
+          <p>ক্রেডিট শেষ হওয়ার কোনো ভয় নেই! Use 5 free Gemini API keys with dedicated browser login slots. When one key hits its daily limit, HKMetaFlow automatically switches to the next.</p>
         </div>
 
         <div class="feat-card">
           <div class="feat-icon">🎬</div>
-          <h3>EPS 1280px &amp; MP4 Keyframe Vision</h3>
-          <p>Extracts crisp high-resolution previews from EPS/AI/SVG vectors and analyzes multi-frame keyframes from MP4 stock videos for accurate literal tagging.</p>
+          <h3>All 8 Formats: Image, Vector &amp; Video</h3>
+          <p>Full support for <strong>JPG, PNG, EPS, AI, SVG, MP4, MOV &amp; MKV</strong>. Extracts crisp 1280px vector previews and multi-frame keyframes from MP4/MOV/MKV stock videos.</p>
         </div>
 
         <div class="feat-card">
           <div class="feat-icon">📊</div>
-          <h3>5 Marketplace CSVs in One Run</h3>
-          <p>Exports properly formatted CSV sheets with accurate official categories for Adobe Stock, Shutterstock, iStock/Getty, Freepik, and Vecteezy simultaneously.</p>
+          <h3>Fixed Magnific (;) &amp; Shutterstock JPG CSV</h3>
+          <p>Exports error-free CSVs for Adobe Stock, Shutterstock (auto <code>.jpg</code> naming), Freepik/Magnific (official semicolon <code>;</code> format), iStock/Getty &amp; Vecteezy in one run.</p>
         </div>
 
         <div class="feat-card">
-          <div class="feat-icon">🔄</div>
-          <h3>Resume Mode &amp; 1-Click Auto-Update</h3>
-          <p>Pause large batches anytime and resume from where you stopped. Built-in auto-updater notifies you whenever a new version releases and installs it automatically.</p>
+          <div class="feat-icon">🛡️</div>
+          <h3>Nuitka C++ Protected + 1-Click Auto-Update</h3>
+          <p>Compiled to native machine code for speed &amp; security. Resume Mode skips finished files cleanly, and built-in auto-updater installs every new release in 1 click.</p>
         </div>
       </div>
     </div>
@@ -952,25 +1080,25 @@
   <section id="pricing">
     <div class="container">
       <div class="sec-head">
-        <div class="sec-tag">Special Discount &amp; First-Time User Offer</div>
-        <h2>Simple, Affordable Pricing — Start 100% Free First</h2>
-        <p>Every new user gets <strong>100 Free Files</strong> built-in <strong>PLUS 1 Month Completely FREE Active License Key</strong> via WhatsApp SMS (<strong>01742-800056</strong>).</p>
+        <div class="sec-tag">New Easy-Choice Pricing &amp; First-Time Offer</div>
+        <h2>সহজ বাজেট প্ল্যান — ক্রেডিট ছাড়াই আনলিমিটেড ফাইল!</h2>
+        <p>Every new user gets <strong>100 Free Files + 1 Month FREE Key</strong> via WhatsApp (<strong>01742-800056</strong>) — আর রেগুলার প্ল্যান শুরু মাত্র <strong>৳150</strong> থেকে, সাথে সবচেয়ে বড় আকর্ষণ <strong>Lifetime ৳2,000</strong>!</p>
       </div>
 
       <!-- First-Time User 1 Month Free License Callout -->
       <div class="bonus-banner">
         <div class="bonus-banner-text">
           <h3>🎁 First-Time User Special Gift: 100 Free Files + 1 Month Active Pro Key FREE!</h3>
-          <p>Install the app to use <strong>100 free files</strong> right away, and send a quick SMS on WhatsApp (<strong>01742-800056</strong>) to receive your <strong>1-Month Free Active License Key</strong> at ৳0 cost.</p>
+          <p>Install v3.1 to test <strong>100 free files</strong> right away, and send an SMS on WhatsApp (<strong>01742-800056</strong>) to receive your <strong>1-Month Free Active Key</strong> + free API Key setup help at ৳0 cost.</p>
         </div>
-        <a class="btn btn-wa" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20am%20a%20new%20user%20and%20want%20to%20claim%20my%201%20Month%20FREE%20Active%20License%20Key%20for%20HKMetaFlow%20Pro%20v3.0." target="_blank" rel="noopener">
+        <a class="btn btn-wa" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20am%20a%20new%20user%20and%20want%20to%20claim%20my%201%20Month%20FREE%20Active%20License%20Key%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
           💬 SMS on WhatsApp for 1 Month Free Key
         </a>
       </div>
 
       <div class="pricing-grid">
         <!-- Free Trial + First-Time 1 Month Free -->
-        <div class="price-card featured">
+        <div class="price-card">
           <div class="ribbon-tag ribbon-green">🎁 First-Time User Free</div>
           <div class="plan-name">Free Trial + 1 Month Free</div>
           <div class="plan-desc">Get 100 free files instantly plus a 1-month active Pro key free for first-time users.</div>
@@ -982,85 +1110,145 @@
           <ul class="plan-list">
             <li>100 Files Free Immediately After Install</li>
             <li>1 Month Active Pro Key 100% FREE (New Users)</li>
-            <li>Full v3.0 Pro SEO + 5 Marketplace CSVs</li>
-            <li>Verified 5-Star XMP Embedding + MP4</li>
-            <li>Claim Key via WhatsApp: 01742-800056</li>
+            <li>All 8 Formats (JPG/PNG/EPS/AI/SVG/MP4/MOV/MKV)</li>
+            <li>5 Marketplace CSVs + 5-Star Direct Embed</li>
+            <li>Free API Key Setup Help (01742-800056)</li>
           </ul>
           <div class="card-btn-stack">
-            <a class="btn btn-wa" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20am%20a%20new%20user%20and%20want%20to%20claim%20my%201%20Month%20FREE%20Active%20License%20Key%20for%20HKMetaFlow%20Pro%20v3.0." target="_blank" rel="noopener">
+            <a class="btn btn-wa" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20am%20a%20new%20user%20and%20want%20to%20claim%20my%201%20Month%20FREE%20Active%20License%20Key%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
               💬 Claim 1 Month Free Key
             </a>
-            <a class="btn btn-outline btn-sm dl-trigger" href="https://www.dropbox.com/scl/fi/p7tvgb4mi853bxmd62v7p/HKMetaFlow_Pro_v3.0_Setup.exe?rlkey=nelzzny7yxacoercmovjm44k9&st=m1ff0lfv&dl=1">
-              ⬇ Download App First
+            <a class="btn btn-outline btn-sm dl-trigger" href="https://www.dropbox.com/scl/fi/6zixcs1uv0mgbjo009pun/HKMetaFlow_Pro_v3.1_Setup.exe?rlkey=44a3dz8knemff5c9lo4cqtbaj&st=40x0hi7v&dl=1">
+              ⬇ Download v3.1 First
             </a>
           </div>
         </div>
 
-        <!-- 1 Month Special Offer -->
+        <!-- 1 Month Starter Offer (৳150) -->
         <div class="price-card">
-          <div class="ribbon-tag ribbon-green">Budget Offer</div>
+          <div class="ribbon-tag ribbon-green">Easy Start • Budget</div>
           <div class="plan-name">1 Month Pro</div>
-          <div class="plan-desc">Affordable monthly renewal after your first free month, with unlimited files.</div>
+          <div class="plan-desc">কম বাজেটে আনলিমিটেড ফাইল — ক্রেডিট শেষ হওয়ার কোনো ঝামেলা নেই।</div>
           <div class="price-row">
-            <div class="price-now" style="color:var(--emerald-bright);">৳250</div>
+            <div class="price-old">৳250</div>
+            <div class="price-now" style="color:var(--emerald-bright);">৳150</div>
           </div>
           <div class="price-period">30 Days Full Unlimited Access</div>
-          <span class="save-pill">1st Month Free for New Users • Renewal ৳250</span>
+          <span class="save-pill">Special Price: Only ৳150 / Month</span>
           <ul class="plan-list">
-            <li>Unlimited Files for 30 Days</li>
-            <li>5-Slot Gmail API Auto-Switcher</li>
-            <li>All 5 Marketplace CSV + XMP</li>
-            <li>Custom AI Command &amp; Resume</li>
-            <li>Direct WhatsApp Activation</li>
+            <li>Unlimited Files (5 Free Gmail API Slots)</li>
+            <li>Pro Anti-Rejection SEO Validator</li>
+            <li>All 8 Formats + 5 Marketplace CSVs</li>
+            <li>Verified 5-Star EXIF/IPTC/XMP Embed</li>
+            <li>Free API Key &amp; Microstock Support</li>
           </ul>
-          <a class="btn btn-primary" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20to%20buy%20the%201%20Month%20Offer%20Key%20(250%20BDT)%20for%20HKMetaFlow%20Pro%20v3.0." target="_blank" rel="noopener">
-            Order 1 Month — ৳250
+          <a class="btn btn-primary" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20to%20buy%20the%201%20Month%20Pro%20Key%20(150%20BDT)%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
+            Order 1 Month — ৳150
           </a>
         </div>
 
-        <!-- 1 Year Special Offer (1200 -> 1000) -->
+        <!-- 1 Year Smart Offer (৳800) -->
         <div class="price-card featured">
-          <div class="ribbon-tag ribbon-green">🔥 Best Offer • Save ৳200</div>
+          <div class="ribbon-tag ribbon-green">🔥 Best Value • Save ৳400</div>
           <div class="plan-name">1 Year Pro</div>
-          <div class="plan-desc">Best value annual license for consistent full-time contributors.</div>
+          <div class="plan-desc">মাসে মাত্র ৳67! নিয়মিত কন্ট্রিবিউটরদের জন্য সেরা বাৎসরিক প্ল্যান।</div>
           <div class="price-row">
             <div class="price-old">৳1,200</div>
-            <div class="price-now" style="color:var(--emerald-bright);">৳1,000</div>
+            <div class="price-now" style="color:var(--emerald-bright);">৳800</div>
           </div>
           <div class="price-period">Full 12 Months Unlimited Pro</div>
-          <span class="save-pill">Offer Price: Only ৳1,000 (Regular ৳1,200)</span>
+          <span class="save-pill">New Offer: Only ৳800 (Regular ৳1,200)</span>
           <ul class="plan-list">
             <li>Unlimited Files for 1 Full Year</li>
-            <li>All Free Auto-Updates Included</li>
-            <li>5-Slot API Switcher + MP4 Vision</li>
+            <li>5-Slot Free Gmail API Auto-Switch</li>
+            <li>All Free v3.x Auto-Updates Included</li>
             <li>Survives Windows Reinstall (HW ID)</li>
-            <li>Priority WhatsApp Support</li>
+            <li>Full Microstock &amp; API Setup Help</li>
           </ul>
-          <a class="btn btn-primary" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20to%20buy%20the%201%20Year%20Offer%20Key%20(1000%20BDT%20instead%20of%201200%20BDT)%20for%20HKMetaFlow%20Pro%20v3.0." target="_blank" rel="noopener">
-            Order 1 Year — ৳1,000
+          <a class="btn btn-primary" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20to%20buy%20the%201%20Year%20Pro%20Key%20(800%20BDT)%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
+            Order 1 Year — ৳800
           </a>
         </div>
 
-        <!-- Lifetime Pro -->
+        <!-- Lifetime Pro (Biggest Attraction ৳2,000) -->
         <div class="price-card gold-featured">
-          <div class="ribbon-tag ribbon-gold">👑 Lifetime VIP</div>
-          <div class="plan-name">Lifetime Pro</div>
-          <div class="plan-desc">Pay once and own HKMetaFlow Pro permanently with all future upgrades.</div>
+          <div class="ribbon-tag ribbon-gold">👑 সবচেয়ে বড় আকর্ষণ • Lifetime VIP</div>
+          <div class="plan-name">Lifetime Pro VIP</div>
+          <div class="plan-desc">একবার পেমেন্ট, আজীবন রিনিউয়ালের চিন্তা শেষ — আমাদের সবচেয়ে জনপ্রিয় অফার!</div>
           <div class="price-row">
+            <div class="price-old">৳3,500</div>
             <div class="price-now" style="color:var(--gold-soft);">৳2,000</div>
           </div>
-          <div class="price-period">One-Time Payment • Forever Access</div>
-          <span class="save-pill" style="background:rgba(212,175,55,0.16);color:var(--gold-soft);border-color:rgba(212,175,55,0.35);">Zero Monthly Renewal</span>
+          <div class="price-period">One-Time Payment • Forever Unlimited</div>
+          <span class="save-pill" style="background:rgba(212,175,55,0.16);color:var(--gold-soft);border-color:rgba(212,175,55,0.35);">Zero Monthly/Yearly Renewal</span>
           <ul class="plan-list">
-            <li>Unlimited Files Forever</li>
-            <li>All Future v3.x / v4.x Auto-Updates</li>
-            <li>Hardware ID Lock (Safe Reinstall)</li>
-            <li>All 5 Marketplaces + XMP + MP4</li>
-            <li>VIP WhatsApp Support</li>
+            <li><strong>Unlimited Files Forever</strong> (Zero Credits)</li>
+            <li>All Future v3.x / v4.x Auto-Updates Free</li>
+            <li>Hardware ID Lock (Safe Windows Reinstall)</li>
+            <li>All 8 Formats + 5 Marketplaces + 5-Star Embed</li>
+            <li><strong>VIP Microstock + Free 5-API Setup Help</strong></li>
           </ul>
-          <a class="btn btn-gold" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20to%20buy%20the%20Lifetime%20Pro%20Key%20(2000%20BDT)%20for%20HKMetaFlow%20Pro%20v3.0." target="_blank" rel="noopener">
-            Order Lifetime — ৳2,000
+          <a class="btn btn-gold" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20to%20buy%20the%20Lifetime%20Pro%20VIP%20Key%20(2000%20BDT)%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
+            👑 Order Lifetime — ৳2,000
           </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dedicated Microstock & Free API Key Setup Support Section -->
+  <section id="support">
+    <div class="container">
+      <div class="support-panel">
+        <div style="text-align:center;max-width:780px;margin:0 auto;">
+          <div class="sec-tag">Contributor-First Promise</div>
+          <h2 style="font-size:clamp(1.55rem,3vw,2.15rem);font-weight:800;margin-bottom:8px;">
+            শুধু সফটওয়্যার নয় — মাইক্রোস্টক ও API Key সেটআপে থাকব আপনার পাশে
+          </h2>
+          <p style="color:#CBD5E1;font-size:0.95rem;">
+            বিশেষ করে মাইক্রোস্টকের যত ধরনের প্রবলেম ফেস করবেন—মেটাডেটা, CSV আপলোড, ফাইল ফরম্যাট বা API Key সেটআপ—যা কিছু লাগবে সাধ্যের মধ্যে সরাসরি হেল্প করা হবে।
+          </p>
+        </div>
+
+        <div class="support-cards">
+          <div class="support-subcard">
+            <h3>🛠️ মাইক্রোস্টকের যেকোনো সমস্যায় সরাসরি হেল্প</h3>
+            <p>
+              মেটাডেটা জেনারেশন, Adobe Stock / Shutterstock / Magnific / Vecteezy-তে CSV আপলোড, EPS বা JPG ফাইল প্রিপারেশন, Similar Content বা মেটাডেটা রিজেকশন সমাধান—কন্ট্রিবিউটর হিসেবে যেকোনো সমস্যায় সাধ্যের মধ্যে সর্বোচ্চ হেল্প পাবেন।
+            </p>
+            <ul class="plan-list" style="margin-bottom:0;">
+              <li>মেটাডেটা ও ৫টি মার্কেটপ্লেস CSV সাপোর্ট</li>
+              <li>ফাইল এক্সপোর্ট, XMP এম্বেড ও আপলোড গাইডলাইন</li>
+              <li>মাইক্রোস্টক ওয়ার্কফ্লো ও রিজেকশন ফিক্সিং টিপস</li>
+            </ul>
+          </div>
+
+          <div class="support-subcard">
+            <h3>🔑 API Key তৈরি করতে না পারলেও সাহায্য করা হবে!</h3>
+            <p>
+              আপনি নতুন হন বা টেকনিক্যাল বিষয় না বোঝেন—কোনো চিন্তা নেই! নিজে Google Gemini API Key তৈরি করতে না পারলে WhatsApp-এ নক দিলেই আমরা ধাপে ধাপে সাহায্য করে আপনার <strong>৫টি ফ্রি API Key</strong> সম্পূর্ণ সেটআপ করে দেব।
+            </p>
+            <ul class="plan-list" style="margin-bottom:0;">
+              <li>API Key সেটআপ হেল্প ১০০% ফ্রি (কোনো চার্জ নেই)</li>
+              <li>অ্যাপের ভেতরেই ১-ক্লিক <strong>Get Key</strong> বাটন আছে</li>
+              <li>একবার ৫টি কী সেট করলেই আনলিমিটেড ফাইল করা যাবে</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="support-footer-row">
+          <div>
+            <div style="font-weight:800;color:var(--emerald-bright);font-size:1rem;">সরাসরি WhatsApp হেল্পলাইন: 01742-800056</div>
+            <div style="font-size:0.86rem;color:var(--muted);">API Key তৈরি, মাইক্রোস্টক সমস্যা, অথবা bKash/Nagad লাইসেন্স অ্যাক্টিভেশনের জন্য যেকোনো সময় মেসেজ দিন।</div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a class="btn btn-outline btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20need%20help%20creating%20my%20free%20Gemini%20API%20Keys%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
+              🔑 API Key হেল্প নিন
+            </a>
+            <a class="btn btn-wa btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20need%20microstock%20support%20or%20license%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
+              💬 WhatsApp-এ মেসেজ দিন
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -1077,19 +1265,19 @@
       <div class="faq-grid">
         <div class="faq-item">
           <h3>How do I get my 1 Month FREE Key or Pro License?</h3>
-          <p>Install HKMetaFlow Pro v3.0 to get <strong>100 free files</strong> immediately. First-time users also receive a <strong>1-Month Active Pro License Key completely FREE</strong> — simply send an SMS to <strong>01742-800056</strong> on WhatsApp to claim it. Paid renewals (৳250/mo, ৳1,000/yr offer, or ৳2,000 Lifetime) are activated instantly via bKash/Nagad.</p>
+          <p>Install HKMetaFlow Pro v3.1 to get <strong>100 free files</strong> immediately. First-time users also get a <strong>1-Month Active Pro Key FREE</strong> — send an SMS on WhatsApp (<strong>01742-800056</strong>) to claim it. Paid plans: <strong>৳150/month</strong>, <strong>৳800/year</strong> (save ৳400), or <strong>৳2,000 Lifetime</strong> via bKash/Nagad.</p>
+        </div>
+        <div class="faq-item">
+          <h3>API Key তৈরি করতে না পারলে বা মাইক্রোস্টকে সমস্যা হলে কী করব?</h3>
+          <p>একদম চিন্তা নেই! অ্যাপের ভেতরেই ১-ক্লিক <strong>Get Key</strong> বাটন আছে, আর না পারলেও WhatsApp-এ (<strong>01742-800056</strong>) নক দিলে আমরাই ফ্রি হেল্প করে আপনার ৫টি ফ্রি API Key সেটআপ করে দেব। পাশাপাশি মাইক্রোস্টকের যেকোনো সমস্যায় সাধ্যের মধ্যে সরাসরি হেল্প পাবেন।</p>
         </div>
         <div class="faq-item">
           <h3>Will I lose my license if I reinstall Windows?</h3>
           <p>No. HKMetaFlow Pro binds your license to your physical motherboard &amp; CPU Hardware ID, so your Machine ID stays the same even after formatting or reinstalling Windows.</p>
         </div>
         <div class="faq-item">
-          <h3>How do future updates work?</h3>
-          <p>Whenever a new version is released, HKMetaFlow Pro automatically notifies you inside the app. Just click <strong>Update Now</strong> and it installs the latest version while keeping your API keys and license intact.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Are the Gemini API keys free to create?</h3>
-          <p>Yes! Inside the app, click the <strong>Get Key</strong> button beside any of the 5 slots to sign in with your Gmail accounts and create free Gemini API keys in under a minute.</p>
+          <h3>How do future updates &amp; 8-format support work?</h3>
+          <p>v3.1 supports <strong>JPG, PNG, EPS, AI, SVG, MP4, MOV &amp; MKV</strong> with 5-slot unlimited Gmail API switching. Whenever a new version releases, click <strong>Update Now</strong> inside the app and it upgrades automatically while keeping your API keys &amp; license safe.</p>
         </div>
       </div>
     </div>
@@ -1099,15 +1287,15 @@
   <footer>
     <div class="container foot-wrap">
       <div>
-        <div style="font-weight:800;font-size:1rem;">HKMetaFlow Pro v3.0</div>
+        <div style="font-weight:800;font-size:1rem;">HKMetaFlow Pro v3.1</div>
         <div class="foot-note">© 2026 Hridoy Khan. All rights reserved. • WhatsApp Support: <strong style="color:var(--emerald-bright);">01742-800056</strong></div>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a class="btn btn-wa btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20need%20help%20with%20HKMetaFlow%20Pro%20v3.0." target="_blank" rel="noopener">
+        <a class="btn btn-wa btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20need%20help%20with%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
           WhatsApp Support
         </a>
-        <a class="btn btn-primary btn-sm dl-trigger" href="https://www.dropbox.com/scl/fi/p7tvgb4mi853bxmd62v7p/HKMetaFlow_Pro_v3.0_Setup.exe?rlkey=nelzzny7yxacoercmovjm44k9&st=m1ff0lfv&dl=1">
-          ⬇ Download v3.0
+        <a class="btn btn-primary btn-sm dl-trigger" href="https://www.dropbox.com/scl/fi/6zixcs1uv0mgbjo009pun/HKMetaFlow_Pro_v3.1_Setup.exe?rlkey=44a3dz8knemff5c9lo4cqtbaj&st=40x0hi7v&dl=1">
+          ⬇ Download v3.1
         </a>
       </div>
     </div>
@@ -1120,7 +1308,7 @@
 
   <!-- Download Toast -->
   <div class="toast" id="dlToast">
-    ⬇ Starting direct download of HKMetaFlow_Pro_v3.0_Setup.exe (113 MB)...
+    ⬇ Starting direct download of HKMetaFlow_Pro_v3.1_Setup.exe...
   </div>
 
   <script>
