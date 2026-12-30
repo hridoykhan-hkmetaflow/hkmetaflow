@@ -1,6 +1,6 @@
 {
-  "version": "3.1",
-  "download_url": "https://www.dropbox.com/scl/fi/6zixcs1uv0mgbjo009pun/HKMetaFlow_Pro_v3.1_Setup.exe?rlkey=44a3dz8knemff5c9lo4cqtbaj&st=40x0hi7v&dl=1",
-  "release_notes": "HKMetaFlow Pro v3.1 Major Update:\n• Full 8-Format Support: JPG, PNG, EPS, AI, SVG, MP4, MOV & MKV\n• Pure-Python Lossless JPG (EXIF 5-Star + Windows Details + IPTC + XMP) & PNG Embedding\n• Fixed Magnific / Freepik CSV to official semicolon (;) format (filename;title;tags;is_ai;people_count)\n• Smart JPG Filename Pairing for Shutterstock & Magnific CSVs + 0-API-Cost Resume Auto-Embed\n• Nuitka C++ Native Code Protection + Pro Anti-Rejection SEO Engine",
+  "version": "3.2",
+  "download_url": "https://www.dropbox.com/scl/fi/veac80ri9ltyuj3d9gf1d/HKMetaFlow_Pro_v3.2_Setup.exe?rlkey=scmivmk888g36555alau7apmu&st=d0e1toal&dl=1",
+  "release_notes": "HKMetaFlow Pro v3.2 Studio — Now 100% FREE!\n• NEW Module: HK Pro Image Upscaler (Offline, Adobe Stock Safe 4–100 MP, Q100 4:4:4, 300 DPI sRGB, Texture Blend & Luminance Clarity)\n• NEW Module: HK Pro Background Remover (Offline 32-bit PNG, Fire/Glow/Smoke White-BG & Black-BG Unmult, True-Color Recovery & Live Halo Inspector)\n• Upgraded Metadata Pro: Full 21 Adobe & 26 Shutterstock category validators, Nature/Holiday drift guards, smarter pairing, Freepik title trim & expanded word-family dedup\n• Smooth Auto-Update: Force-closes old app & helpers automatically, no 'Folder Exists' warning, preserves your 5 API Keys & settings\n• Good News: App is now 100% FREE! Free License Key, 5 Free API setup & support via WhatsApp: 01742-800056",
   "mandatory": false
 }

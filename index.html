@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HKMetaFlow Pro v3.1 — Unlimited AI Microstock Metadata Generator &amp; XMP Embedder</title>
-  <meta name="description" content="HKMetaFlow Pro v3.1 — Unlimited microstock metadata generator with 5 Free Gmail API Auto-Switch, Pro Anti-Rejection SEO, and verified 5-Star EXIF/IPTC/XMP embedding for JPG, PNG, EPS, AI, SVG, MP4, MOV &amp; MKV across Adobe Stock, Shutterstock, iStock, Freepik/Magnific &amp; Vecteezy." />
-  <meta name="keywords" content="HKMetaFlow Pro, microstock metadata generator, Adobe Stock CSV generator, Shutterstock metadata tool, EPS XMP embedder, AI keyword generator, Hridoy Khan" />
+  <title>HKMetaFlow Pro v3.2 Studio — 100% Free All-in-One Microstock Suite</title>
+  <meta name="description" content="HKMetaFlow Pro v3.2 Studio is now 100% FREE! All-in-one Windows microstock suite: Metadata Pro (5 Free Gmail API Auto-Switch, 8 formats, 5 marketplace CSVs &amp; 5-Star XMP embed), Offline HK Pro Image Upscaler (Adobe Stock Safe 4–100 MP), and Offline Pro Background Remover (32-bit transparent PNG with Fire/Glow/Smoke modes &amp; Live Halo Inspector)." />
+  <meta name="keywords" content="HKMetaFlow Pro v3.2, free microstock metadata generator, Adobe Stock CSV generator, Shutterstock metadata tool, free image upscaler Adobe Stock, free background remover PNG, EPS XMP embedder, Hridoy Khan" />
   <meta name="author" content="Hridoy Khan" />
   <link rel="canonical" href="https://hridoykhan-hkmetaflow.github.io/hkmetaflow/" />
   <link rel="icon" type="image/png" href="logo.png" />
@@ -13,8 +13,8 @@
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://hridoykhan-hkmetaflow.github.io/hkmetaflow/" />
-  <meta property="og:title" content="HKMetaFlow Pro v3.1 — Unlimited AI Microstock Metadata &amp; Anti-Rejection SEO Engine" />
-  <meta property="og:description" content="ক্রেডিট শেষ হওয়ার ভয় ছাড়াই ৫টি ফ্রি Gmail API দিয়ে আনলিমিটেড ফাইল! JPG, PNG, EPS, AI, SVG, MP4, MOV &amp; MKV সাপোর্ট। 1 Month ৳150, 1 Year ৳800, Lifetime ৳2,000 + ফ্রি API ও মাইক্রোস্টক সাপোর্ট!" />
+  <meta property="og:title" content="HKMetaFlow Pro v3.2 Studio — Now 100% FREE (Metadata + Upscaler + Remove BG)" />
+  <meta property="og:description" content="দারুণ সুখবর! HKMetaFlow Pro v3.2 এখন সম্পূর্ণ ফ্রি! Metadata Pro (৫টি ফ্রি Gmail API), Offline Image Upscaler (4–100 MP) ও Offline Background Remover (32-bit PNG + Fire/Glow মোড) একসাথে। ফ্রি কী, API সেটআপ ও সাপোর্টের জন্য WhatsApp: 01742-800056।" />
   <meta property="og:image" content="https://hridoykhan-hkmetaflow.github.io/hkmetaflow/app-home.png" />
 
   <!-- Schema.org JSON-LD -->
@@ -22,14 +22,14 @@
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "HKMetaFlow Pro",
-    "softwareVersion": "3.1",
+    "name": "HKMetaFlow Pro Studio",
+    "softwareVersion": "3.2",
     "operatingSystem": "Windows",
     "applicationCategory": "DesignApplication",
     "author": { "@type": "Person", "name": "Hridoy Khan" },
     "offers": {
       "@type": "Offer",
-      "price": "150",
+      "price": "0",
       "priceCurrency": "BDT"
     },
     "url": "https://hridoykhan-hkmetaflow.github.io/hkmetaflow/"
@@ -42,11 +42,16 @@
 
   <style>
     :root {
+      /* Harmonized v3.2 Deep Carbon Graphite + Royal Cobalt Blue + Emerald & Gold Palette */
       --bg: #070C12;
-      --bg-soft: #0D151F;
-      --card: #121C27;
-      --card-hover: #172433;
-      --border: #223244;
+      --bg-deep: #0B0E14;
+      --bg-soft: #0F131C;
+      --card: #141923;
+      --card-hover: #1B2230;
+      --border: #252F42;
+      --cobalt: #2563EB;
+      --cobalt-hover: #1D4ED8;
+      --cobalt-light: #60A5FA;
       --emerald: #059669;
       --emerald-hover: #047857;
       --emerald-bright: #34D399;
@@ -54,18 +59,19 @@
       --gold-soft: #F3D574;
       --whatsapp: #16A34A;
       --whatsapp-hover: #15803D;
-      --text: #F8FAFC;
+      --text: #F1F5F9;
       --muted: #94A3B8;
-      --danger: #F87171;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Inter', 'Hind Siliguri', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      background: radial-gradient(circle at 20% 0%, rgba(5, 150, 105, 0.14), transparent 45%),
-                  radial-gradient(circle at 85% 10%, rgba(212, 175, 55, 0.10), transparent 40%),
-                  var(--bg);
+      background:
+        radial-gradient(circle at 15% 0%, rgba(37, 99, 235, 0.14), transparent 42%),
+        radial-gradient(circle at 55% 4%, rgba(16, 185, 129, 0.12), transparent 40%),
+        radial-gradient(circle at 88% 12%, rgba(212, 175, 55, 0.11), transparent 38%),
+        var(--bg-deep);
       color: var(--text);
       line-height: 1.6;
       overflow-x: hidden;
@@ -75,42 +81,47 @@
     img { max-width: 100%; display: block; }
 
     .container {
-      max-width: 1160px;
+      max-width: 1180px;
       margin: 0 auto;
       padding: 0 20px;
     }
 
-    /* Top Offer Ribbon */
+    /* Top Free Announcement Ribbon */
     .offer-bar {
-      background: linear-gradient(90deg, #064E3B, #0F3B2E 45%, #3B2E08 100%);
-      border-bottom: 1px solid rgba(212, 175, 55, 0.35);
-      padding: 9px 16px;
+      background: linear-gradient(90deg, #064E3B, #102A43 48%, #3B2E08 100%);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.38);
+      padding: 10px 16px;
       text-align: center;
-      font-size: 0.88rem;
+      font-size: 0.89rem;
       font-weight: 600;
       color: #FDE68A;
     }
     .offer-bar span.hl {
-      color: #34D399;
+      color: var(--emerald-bright);
+      font-weight: 800;
+    }
+    .offer-bar span.cb {
+      color: #93C5FD;
       font-weight: 800;
     }
     .offer-bar a {
       margin-left: 10px;
       background: var(--gold);
       color: #070C12;
-      padding: 3px 10px;
+      padding: 3px 11px;
       border-radius: 999px;
       font-size: 0.78rem;
       font-weight: 800;
       display: inline-block;
     }
+    .offer-bar a:hover { filter: brightness(1.08); }
 
     /* Sticky Navbar */
     header {
       position: sticky;
       top: 0;
       z-index: 90;
-      background: rgba(7, 12, 18, 0.86);
+      background: rgba(11, 14, 20, 0.88);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
@@ -130,7 +141,7 @@
       width: 40px;
       height: 40px;
       border-radius: 10px;
-      border: 1px solid rgba(212, 175, 55, 0.4);
+      border: 1px solid rgba(212, 175, 55, 0.45);
     }
     .brand-title {
       font-weight: 800;
@@ -145,8 +156,8 @@
     nav.nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
-      font-size: 0.92rem;
+      gap: 20px;
+      font-size: 0.9rem;
       font-weight: 500;
       color: var(--muted);
     }
@@ -173,23 +184,29 @@
     }
     .btn:hover { transform: translateY(-2px); }
     .btn-primary {
+      background: linear-gradient(135deg, var(--cobalt), #3B82F6);
+      color: #FFFFFF;
+      box-shadow: 0 10px 26px rgba(37, 99, 235, 0.34);
+    }
+    .btn-primary:hover { background: linear-gradient(135deg, var(--cobalt-hover), var(--cobalt)); }
+    .btn-emerald {
       background: linear-gradient(135deg, var(--emerald), #10B981);
       color: #FFFFFF;
-      box-shadow: 0 10px 26px rgba(5, 150, 105, 0.35);
+      box-shadow: 0 10px 26px rgba(16, 185, 129, 0.3);
     }
-    .btn-primary:hover { background: linear-gradient(135deg, var(--emerald-hover), var(--emerald)); }
+    .btn-emerald:hover { background: linear-gradient(135deg, var(--emerald-hover), var(--emerald)); }
     .btn-gold {
       background: linear-gradient(135deg, var(--gold), #E8C547);
       color: #070C12;
-      box-shadow: 0 10px 26px rgba(212, 175, 55, 0.28);
+      box-shadow: 0 10px 26px rgba(212, 175, 55, 0.25);
     }
     .btn-gold:hover { filter: brightness(1.06); }
     .btn-outline {
-      background: rgba(20, 29, 38, 0.8);
+      background: rgba(20, 25, 35, 0.85);
       border-color: var(--border);
       color: var(--text);
     }
-    .btn-outline:hover { border-color: var(--emerald-bright); background: var(--card-hover); }
+    .btn-outline:hover { border-color: var(--cobalt-light); background: var(--card-hover); }
     .btn-wa {
       background: var(--whatsapp);
       color: #FFFFFF;
@@ -199,19 +216,19 @@
 
     /* Hero Section */
     .hero {
-      padding: 62px 0 42px;
+      padding: 60px 0 42px;
       text-align: center;
     }
     .hero-badge {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 14px;
+      padding: 6px 15px;
       border-radius: 999px;
-      background: rgba(5, 150, 105, 0.14);
-      border: 1px solid rgba(52, 211, 153, 0.35);
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.42);
       color: var(--emerald-bright);
-      font-size: 0.83rem;
+      font-size: 0.84rem;
       font-weight: 700;
       margin-bottom: 20px;
     }
@@ -229,24 +246,25 @@
     }
 
     .hero h1 {
-      font-size: clamp(2.1rem, 4.8vw, 3.55rem);
+      font-size: clamp(2.05rem, 4.7vw, 3.55rem);
       font-weight: 900;
-      line-height: 1.13;
+      line-height: 1.14;
       letter-spacing: -0.03em;
-      max-width: 900px;
+      max-width: 960px;
       margin: 0 auto 18px;
     }
     .hero h1 .accent {
-      background: linear-gradient(90deg, #34D399, #F3D574);
+      background: linear-gradient(90deg, #60A5FA, #34D399 52%, #F3D574);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
     .hero p.lead {
       color: var(--muted);
-      font-size: clamp(1rem, 1.8vw, 1.16rem);
-      max-width: 730px;
+      font-size: clamp(1rem, 1.8vw, 1.15rem);
+      max-width: 780px;
       margin: 0 auto 28px;
     }
+    .hero p.lead strong { color: var(--text); }
     .hero-cta {
       display: flex;
       flex-wrap: wrap;
@@ -255,18 +273,18 @@
       margin-bottom: 14px;
     }
     .hero-meta {
-      font-size: 0.84rem;
+      font-size: 0.85rem;
       color: var(--muted);
       margin-bottom: 34px;
     }
     .hero-meta strong { color: var(--gold-soft); }
 
-    /* Live Stats Bar (Visitors + Downloads + Trial + Platforms) */
+    /* Live Counter Stats Bar */
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 14px;
-      max-width: 960px;
+      max-width: 980px;
       margin: 0 auto;
     }
     .stat-card {
@@ -275,21 +293,28 @@
       border-radius: 14px;
       padding: 18px 14px;
       text-align: center;
-      position: relative;
-      overflow: hidden;
     }
     .stat-card.live {
-      border-color: rgba(52, 211, 153, 0.35);
-      background: linear-gradient(180deg, rgba(5, 150, 105, 0.10), var(--card));
+      border-color: rgba(52, 211, 153, 0.36);
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.1), var(--card));
+    }
+    .stat-card.cobalt-stat {
+      border-color: rgba(96, 165, 250, 0.36);
+      background: linear-gradient(180deg, rgba(37, 99, 235, 0.11), var(--card));
+    }
+    .stat-card.gold-stat {
+      border-color: rgba(212, 175, 55, 0.42);
+      background: linear-gradient(180deg, rgba(212, 175, 55, 0.11), var(--card));
     }
     .stat-val {
-      font-size: 1.75rem;
+      font-size: 1.7rem;
       font-weight: 900;
       color: var(--text);
       letter-spacing: -0.02em;
       line-height: 1.2;
     }
     .stat-card.live .stat-val { color: var(--emerald-bright); }
+    .stat-card.cobalt-stat .stat-val { color: var(--cobalt-light); }
     .stat-card.gold-stat .stat-val { color: var(--gold-soft); }
     .stat-lbl {
       font-size: 0.8rem;
@@ -312,10 +337,10 @@
     }
 
     /* Section Generic */
-    section { padding: 64px 0; }
+    section { padding: 62px 0; }
     .sec-head {
       text-align: center;
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto 38px;
     }
     .sec-tag {
@@ -334,11 +359,69 @@
     }
     .sec-head p { color: var(--muted); font-size: 0.98rem; }
 
-    /* 2-Screenshot Showcase (App Home + License Manager) */
+    /* 3-Module Studio Overview Cards */
+    .studio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .studio-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 17px;
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .studio-card:hover { transform: translateY(-4px); }
+    .studio-card.mod-meta {
+      border-top: 3px solid var(--emerald-bright);
+    }
+    .studio-card.mod-up {
+      border-top: 3px solid var(--cobalt-light);
+    }
+    .studio-card.mod-bg {
+      border-top: 3px solid var(--gold);
+    }
+    .mod-chip {
+      display: inline-block;
+      width: fit-content;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .mod-chip.em { background: rgba(16, 185, 129, 0.16); color: var(--emerald-bright); border: 1px solid rgba(52, 211, 153, 0.35); }
+    .mod-chip.cb { background: rgba(37, 99, 235, 0.18); color: #93C5FD; border: 1px solid rgba(96, 165, 250, 0.35); }
+    .mod-chip.gd { background: rgba(212, 175, 55, 0.16); color: var(--gold-soft); border: 1px solid rgba(212, 175, 55, 0.35); }
+    .studio-card h3 {
+      font-size: 1.18rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .studio-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .mod-foot {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--emerald-bright);
+    }
+
+    /* 4-Screenshot Showcase (2x2 Grid) */
     .showcase-grid {
       display: grid;
-      grid-template-columns: 1.32fr 1fr;
-      gap: 22px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
       align-items: stretch;
     }
     .shot-card {
@@ -351,7 +434,7 @@
       transition: border-color 0.2s ease, transform 0.2s ease;
     }
     .shot-card:hover {
-      border-color: rgba(52, 211, 153, 0.5);
+      border-color: rgba(96, 165, 250, 0.55);
       transform: translateY(-3px);
     }
     .shot-top {
@@ -360,20 +443,27 @@
       justify-content: space-between;
       margin-bottom: 12px;
       gap: 10px;
+      flex-wrap: wrap;
     }
     .shot-title {
       font-weight: 700;
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       color: var(--text);
     }
     .shot-badge {
-      font-size: 0.74rem;
-      font-weight: 700;
+      font-size: 0.72rem;
+      font-weight: 800;
       padding: 3px 10px;
       border-radius: 999px;
       background: rgba(212, 175, 55, 0.14);
       color: var(--gold-soft);
       border: 1px solid rgba(212, 175, 55, 0.3);
+      white-space: nowrap;
+    }
+    .shot-badge.new-cb {
+      background: rgba(37, 99, 235, 0.18);
+      color: #93C5FD;
+      border-color: rgba(96, 165, 250, 0.35);
     }
     .shot-img-wrap {
       position: relative;
@@ -382,6 +472,7 @@
       border: 1px solid var(--border);
       background: #070B10;
       cursor: zoom-in;
+      min-height: 210px;
       flex: 1;
       display: flex;
       align-items: center;
@@ -394,6 +485,18 @@
       transition: transform 0.25s ease;
     }
     .shot-img-wrap:hover img { transform: scale(1.015); }
+    .shot-fallback {
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+    .shot-fallback code {
+      color: var(--gold-soft);
+      background: rgba(255,255,255,0.06);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
     .shot-caption {
       font-size: 0.84rem;
       color: var(--muted);
@@ -457,8 +560,8 @@
       width: 42px;
       height: 42px;
       border-radius: 11px;
-      background: rgba(5, 150, 105, 0.14);
-      border: 1px solid rgba(52, 211, 153, 0.3);
+      background: rgba(37, 99, 235, 0.16);
+      border: 1px solid rgba(96, 165, 250, 0.3);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -474,6 +577,13 @@
       font-size: 0.89rem;
       color: var(--muted);
     }
+    .feat-card code {
+      background: rgba(255,255,255,0.07);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      color: #E2E8F0;
+    }
 
     /* Marketplaces Strip */
     .market-strip {
@@ -488,20 +598,65 @@
       border: 1px solid var(--border);
       padding: 9px 18px;
       border-radius: 999px;
-      font-size: 0.88rem;
+      font-size: 0.87rem;
       font-weight: 700;
       color: var(--text);
     }
     .market-pill span { color: var(--emerald-bright); margin-right: 6px; }
 
-    /* Pricing & Special Offers */
-    .pricing-grid {
+    /* Lists */
+    .plan-list {
+      list-style: none;
+      margin-bottom: 20px;
+      flex: 1;
+    }
+    .plan-list li {
+      font-size: 0.87rem;
+      color: #CBD5E1;
+      padding: 5px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .plan-list li::before {
+      content: "✓";
+      color: var(--emerald-bright);
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    /* 100% Free Forever Section (Replaces old paid pricing!) */
+    .free-hero-banner {
+      background: linear-gradient(135deg, rgba(5, 150, 105, 0.2), rgba(37, 99, 235, 0.16) 52%, rgba(212, 175, 55, 0.16));
+      border: 1.5px solid rgba(52, 211, 153, 0.55);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      box-shadow: 0 14px 36px rgba(5, 150, 105, 0.16);
+    }
+    .free-hero-banner h3 {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: var(--gold-soft);
+      margin-bottom: 6px;
+    }
+    .free-hero-banner p {
+      font-size: 0.94rem;
+      color: #E2E8F0;
+      max-width: 720px;
+    }
+    .free-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 18px;
       align-items: stretch;
     }
-    .price-card {
+    .free-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 18px;
@@ -511,16 +666,14 @@
       position: relative;
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
-    .price-card:hover { transform: translateY(-4px); }
-    .price-card.featured {
+    .free-card:hover { transform: translateY(-4px); }
+    .free-card.highlight-em {
       border: 1.5px solid var(--emerald-bright);
-      background: linear-gradient(180deg, rgba(5, 150, 105, 0.12), var(--card) 48%);
-      box-shadow: 0 18px 40px rgba(5, 150, 105, 0.18);
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.11), var(--card) 48%);
     }
-    .price-card.gold-featured {
+    .free-card.highlight-gd {
       border: 1.5px solid var(--gold);
-      background: linear-gradient(180deg, rgba(212, 175, 55, 0.13), var(--card) 48%);
-      box-shadow: 0 18px 40px rgba(212, 175, 55, 0.16);
+      background: linear-gradient(180deg, rgba(212, 175, 55, 0.12), var(--card) 48%);
     }
     .ribbon-tag {
       position: absolute;
@@ -536,8 +689,8 @@
       white-space: nowrap;
     }
     .ribbon-green { background: var(--emerald-bright); color: #052E16; }
+    .ribbon-blue { background: var(--cobalt-light); color: #0B1220; }
     .ribbon-gold { background: var(--gold); color: #070C12; }
-
     .plan-name {
       font-size: 1.05rem;
       font-weight: 800;
@@ -547,174 +700,22 @@
       font-size: 0.82rem;
       color: var(--muted);
       min-height: 38px;
-      margin-bottom: 14px;
-    }
-    .price-row {
-      display: flex;
-      align-items: baseline;
-      gap: 8px;
-      margin-bottom: 4px;
-    }
-    .price-old {
-      font-size: 0.98rem;
-      color: #64748B;
-      text-decoration: line-through;
-      font-weight: 600;
+      margin-bottom: 12px;
     }
     .price-now {
       font-size: 2.05rem;
       font-weight: 900;
       letter-spacing: -0.03em;
+      color: var(--emerald-bright);
+      line-height: 1.15;
     }
     .price-period {
       font-size: 0.82rem;
       color: var(--muted);
-      margin-bottom: 16px;
-    }
-    .save-pill {
-      display: inline-block;
-      background: rgba(52, 211, 153, 0.16);
-      color: var(--emerald-bright);
-      border: 1px solid rgba(52, 211, 153, 0.35);
-      border-radius: 6px;
-      font-size: 0.74rem;
-      font-weight: 800;
-      padding: 2px 8px;
-      margin-bottom: 12px;
-      width: fit-content;
-    }
-    .plan-list {
-      list-style: none;
-      margin-bottom: 22px;
-      flex: 1;
-    }
-    .plan-list li {
-      font-size: 0.85rem;
-      color: #CBD5E1;
-      padding: 5px 0;
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-    }
-    .plan-list li::before {
-      content: "✓";
-      color: var(--emerald-bright);
-      font-weight: 900;
+      margin-bottom: 14px;
     }
 
-    .bonus-banner {
-      background: linear-gradient(135deg, rgba(5, 150, 105, 0.18), rgba(212, 175, 55, 0.14));
-      border: 1.5px solid rgba(52, 211, 153, 0.5);
-      border-radius: 16px;
-      padding: 18px 22px;
-      margin-bottom: 26px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-      box-shadow: 0 12px 32px rgba(5, 150, 105, 0.14);
-    }
-    .bonus-banner-text h3 {
-      font-size: 1.08rem;
-      font-weight: 800;
-      color: var(--gold-soft);
-      margin-bottom: 4px;
-    }
-    .bonus-banner-text p {
-      font-size: 0.9rem;
-      color: #E2E8F0;
-    }
-    .card-btn-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    /* FAQ */
-    .faq-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
-      max-width: 980px;
-      margin: 0 auto;
-    }
-    .faq-item {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-    }
-    .faq-item h3 {
-      font-size: 0.98rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-      color: var(--gold-soft);
-    }
-    .faq-item p {
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    /* Footer */
-    footer {
-      border-top: 1px solid var(--border);
-      background: #05090E;
-      padding: 34px 0;
-      margin-top: 24px;
-    }
-    .foot-wrap {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-    .foot-note { font-size: 0.85rem; color: var(--muted); }
-
-    /* Lightbox Modal for Zooming Screenshots */
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      z-index: 999;
-      background: rgba(4, 8, 13, 0.92);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      cursor: zoom-out;
-    }
-    .lightbox.open { display: flex; }
-    .lightbox img {
-      max-width: 94vw;
-      max-height: 90vh;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      box-shadow: 0 24px 80px rgba(0,0,0,0.7);
-    }
-
-    /* Toast Notification on Download */
-    .toast {
-      position: fixed;
-      bottom: 22px;
-      right: 22px;
-      z-index: 990;
-      background: #0F291E;
-      border: 1px solid var(--emerald-bright);
-      color: var(--text);
-      padding: 13px 18px;
-      border-radius: 12px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      box-shadow: 0 16px 40px rgba(0,0,0,0.5);
-      transform: translateY(120px);
-      opacity: 0;
-      transition: all 0.25s ease;
-    }
-    .toast.show { transform: translateY(0); opacity: 1; }
-
-
-    /* 5-Slot & Anti-Rejection Spotlight + Support Promise */
+    /* Spotlight & Auto-Update Box */
     .spotlight-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -730,11 +731,11 @@
     .spotlight-card:hover { transform: translateY(-3px); }
     .spotlight-card.em-card {
       border-color: rgba(52, 211, 153, 0.45);
-      background: linear-gradient(180deg, rgba(5, 150, 105, 0.11), var(--card) 55%);
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.1), var(--card) 55%);
     }
-    .spotlight-card.gd-card {
-      border-color: rgba(212, 175, 55, 0.45);
-      background: linear-gradient(180deg, rgba(212, 175, 55, 0.11), var(--card) 55%);
+    .spotlight-card.cb-card {
+      border-color: rgba(96, 165, 250, 0.45);
+      background: linear-gradient(180deg, rgba(37, 99, 235, 0.11), var(--card) 55%);
     }
     .spot-pill {
       display: inline-block;
@@ -745,10 +746,10 @@
       margin-bottom: 12px;
       letter-spacing: 0.03em;
     }
-    .spot-pill.em { background: rgba(5, 150, 105, 0.22); color: var(--emerald-bright); border: 1px solid rgba(52, 211, 153, 0.4); }
-    .spot-pill.gd { background: rgba(212, 175, 55, 0.18); color: var(--gold-soft); border: 1px solid rgba(212, 175, 55, 0.4); }
+    .spot-pill.em { background: rgba(16, 185, 129, 0.2); color: var(--emerald-bright); border: 1px solid rgba(52, 211, 153, 0.4); }
+    .spot-pill.cb { background: rgba(37, 99, 235, 0.22); color: #93C5FD; border: 1px solid rgba(96, 165, 250, 0.4); }
     .spotlight-card h3 {
-      font-size: 1.22rem;
+      font-size: 1.2rem;
       font-weight: 800;
       margin-bottom: 10px;
       line-height: 1.35;
@@ -758,8 +759,53 @@
       color: #CBD5E1;
       margin-bottom: 14px;
     }
+
+    /* Auto-Update Guide Banner */
+    .update-panel {
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.14), var(--card) 55%, rgba(16, 185, 129, 0.1));
+      border: 1px solid rgba(96, 165, 250, 0.42);
+      border-radius: 18px;
+      padding: 26px 24px;
+    }
+    .update-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .update-step {
+      background: rgba(11, 14, 20, 0.78);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 18px;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(37, 99, 235, 0.24);
+      color: #93C5FD;
+      font-weight: 800;
+      font-size: 0.85rem;
+      margin-bottom: 10px;
+      border: 1px solid rgba(96, 165, 250, 0.4);
+    }
+    .update-step h3 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .update-step p {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Support Panel */
     .support-panel {
-      background: linear-gradient(135deg, rgba(5, 150, 105, 0.14), rgba(18, 28, 39, 0.96) 52%, rgba(212, 175, 55, 0.12));
+      background: linear-gradient(135deg, rgba(5, 150, 105, 0.14), rgba(20, 25, 35, 0.96) 52%, rgba(212, 175, 55, 0.12));
       border: 1.5px solid rgba(52, 211, 153, 0.42);
       border-radius: 18px;
       padding: 30px 26px;
@@ -772,7 +818,7 @@
       margin-top: 22px;
     }
     .support-subcard {
-      background: rgba(7, 12, 18, 0.72);
+      background: rgba(11, 14, 20, 0.74);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 20px;
@@ -799,29 +845,111 @@
       gap: 14px;
     }
 
-    /* Responsive */
-    @media (max-width: 1020px) {
-      .pricing-grid { grid-template-columns: repeat(2, 1fr); }
-      .feat-grid { grid-template-columns: repeat(2, 1fr); }
-      .showcase-grid { grid-template-columns: 1fr; }
+    /* FAQ */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      max-width: 1020px;
+      margin: 0 auto;
     }
-    @media (max-width: 760px) {
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .faq-item h3 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--gold-soft);
+    }
+    .faq-item p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: #06090F;
+      padding: 34px 0;
+      margin-top: 24px;
+    }
+    .foot-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .foot-note { font-size: 0.85rem; color: var(--muted); }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(4, 8, 13, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 90vh;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 80px rgba(0,0,0,0.7);
+    }
+
+    /* Download Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 990;
+      background: #0F2418;
+      border: 1px solid var(--emerald-bright);
+      color: var(--text);
+      padding: 13px 18px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.5);
+      transform: translateY(120px);
+      opacity: 0;
+      transition: all 0.25s ease;
+    }
+    .toast.show { transform: translateY(0); opacity: 1; }
+
+    /* Responsive */
+    @media (max-width: 1060px) {
+      .free-grid { grid-template-columns: repeat(2, 1fr); }
+      .studio-grid, .feat-grid, .update-steps { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 780px) {
       nav.nav-links { display: none; }
       .stats-grid { grid-template-columns: repeat(2, 1fr); }
-      .pricing-grid, .feat-grid, .faq-grid, .spotlight-grid, .support-cards { grid-template-columns: 1fr; }
+      .studio-grid, .showcase-grid, .free-grid, .feat-grid, .spotlight-grid, .update-steps, .support-cards, .faq-grid {
+        grid-template-columns: 1fr;
+      }
       .hero { padding-top: 40px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Top Limited-Time Offer Banner -->
+  <!-- Top Big News Ribbon -->
   <div class="offer-bar">
-    🚀 <strong>v3.1 New Offer:</strong> <span class="hl">100 Free Files + 1 Month FREE Key</span> (New Users) &nbsp;•&nbsp;
-    1 Month <span class="hl">৳150</span> &nbsp;•&nbsp;
-    1 Year <span style="text-decoration:line-through;opacity:0.75;">৳1,200</span> <span class="hl">৳800</span> &nbsp;•&nbsp;
-    👑 Lifetime <span class="hl">৳2,000</span> (Unlimited Files!)
-    <a href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20am%20a%20new%20user%20and%20want%20to%20claim%20my%201%20Month%20FREE%20Active%20License%20Key%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">Claim Free Key</a>
+    🎉 <strong>নতুন সুখবর (v3.2 Studio):</strong> HKMetaFlow Pro এখন <span class="hl">সম্পূর্ণ ফ্রি (৳0)!</span> &nbsp;•&nbsp;
+    <span class="cb">Metadata Pro</span> + <span class="cb">Offline Image Upscaler</span> + <span class="cb">Offline Remove BG (PNG)</span> &nbsp;•&nbsp;
+    ফ্রি কী ও API সহায়তা: <strong>01742-800056</strong>
+    <a href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20my%20FREE%20License%20Key%20and%20API%20setup%20help%20for%20HKMetaFlow%20Pro%20v3.2." target="_blank" rel="noopener">Get Free Key</a>
   </div>
 
   <!-- Navbar -->
@@ -830,27 +958,28 @@
       <a href="#" class="brand">
         <img src="logo.png" alt="HKMetaFlow Pro Logo" />
         <div>
-          <div class="brand-title">HKMetaFlow Pro</div>
-          <div class="brand-sub">v3.1 • by Hridoy Khan</div>
+          <div class="brand-title">HKMetaFlow Pro Studio</div>
+          <div class="brand-sub">v3.2 • 100% Free • by Hridoy Khan</div>
         </div>
       </a>
 
       <nav class="nav-links">
-        <a href="#preview">App Preview</a>
+        <a href="#modules">3 Modules</a>
+        <a href="#preview">Screenshots</a>
         <a href="#demo">Video Demo</a>
-        <a href="#unlimited-seo">5-Slot &amp; SEO</a>
-        <a href="#features">Features</a>
-        <a href="#pricing">Offers &amp; Pricing</a>
-        <a href="#support">Microstock Support</a>
+        <a href="#features">What’s New</a>
+        <a href="#pricing">100% Free</a>
+        <a href="#update">Auto-Update</a>
+        <a href="#support">Support</a>
         <a href="#faq">FAQ</a>
       </nav>
 
       <div class="nav-actions">
-        <a class="btn btn-wa btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20to%20know%20about%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
+        <a class="btn btn-wa btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20need%20help%20or%20API%20setup%20for%20HKMetaFlow%20Pro%20v3.2." target="_blank" rel="noopener">
           WhatsApp
         </a>
-        <a class="btn btn-primary btn-sm dl-trigger" href="https://www.dropbox.com/scl/fi/6zixcs1uv0mgbjo009pun/HKMetaFlow_Pro_v3.1_Setup.exe?rlkey=44a3dz8knemff5c9lo4cqtbaj&st=40x0hi7v&dl=1">
-          Download v3.1
+        <a class="btn btn-primary btn-sm dl-trigger" href="https://www.dropbox.com/scl/fi/veac80ri9ltyuj3d9gf1d/HKMetaFlow_Pro_v3.2_Setup.exe?rlkey=scmivmk888g36555alau7apmu&st=d0e1toal&dl=1">
+          Download v3.2
         </a>
       </div>
     </div>
@@ -861,34 +990,34 @@
     <div class="container">
       <div class="hero-badge">
         <span class="dot"></span>
-        New Release: HKMetaFlow Pro v3.1 — 5-Slot Unlimited API &amp; Anti-Rejection SEO
+        New Release: HKMetaFlow Pro v3.2 Studio — Now 100% FREE All-in-One Suite
       </div>
 
       <h1>
-        Unlimited Microstock Metadata &amp; <span class="accent">Anti-Rejection SEO</span> in One Click
+        All-in-One Microstock Studio — <span class="accent">Metadata, Upscaler &amp; Remove BG</span>
       </h1>
 
       <p class="lead">
-        ক্রেডিট শেষ হওয়ার ভয় ছাড়াই <strong>৫টি ফ্রি Gmail API</strong> দিয়ে <strong>আনলিমিটেড ফাইল</strong> প্রসেস করুন! Visually analyze <strong>JPG, PNG, EPS, AI, SVG, MP4, MOV &amp; MKV</strong> files for <strong>Adobe Stock, Shutterstock, Freepik/Magnific, iStock &amp; Vecteezy</strong> — with verified <strong>5-Star EXIF/IPTC/XMP</strong> embedding.
+        দারুণ সুখবর! <strong>HKMetaFlow Pro v3.2</strong> এখন সবার জন্য <strong>সম্পূর্ণ ফ্রি</strong>! এক অ্যাপেই পাচ্ছেন <strong>Metadata Pro</strong> (৫টি ফ্রি Gmail API Auto-Switch, 8 ফরম্যাট, 5 মার্কেটপ্লেস CSV ও 5-Star XMP এম্বেড), অফলাইন <strong>HK Pro Image Upscaler</strong> (Adobe Stock Safe 4–100 MP) এবং অফলাইন <strong>Pro Background Remover</strong> (32-bit transparent PNG ও Fire/Glow/Smoke মোড)।
       </p>
 
       <div class="hero-cta">
-        <a class="btn btn-primary dl-trigger" href="https://www.dropbox.com/scl/fi/6zixcs1uv0mgbjo009pun/HKMetaFlow_Pro_v3.1_Setup.exe?rlkey=44a3dz8knemff5c9lo4cqtbaj&st=40x0hi7v&dl=1">
-          ⬇ Download v3.1 (100 Free Files)
+        <a class="btn btn-primary dl-trigger" href="https://www.dropbox.com/scl/fi/veac80ri9ltyuj3d9gf1d/HKMetaFlow_Pro_v3.2_Setup.exe?rlkey=scmivmk888g36555alau7apmu&st=d0e1toal&dl=1">
+          ⬇ Download v3.2 Studio (FREE)
         </a>
-        <a class="btn btn-wa" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20am%20a%20new%20user%20and%20want%20to%20claim%20my%201%20Month%20FREE%20Active%20License%20Key%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
-          🎁 Claim 1 Month FREE Key (WhatsApp)
+        <a class="btn btn-wa" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20my%20FREE%20License%20Key%20and%20Gemini%20API%20setup%20help%20for%20HKMetaFlow%20Pro%20v3.2." target="_blank" rel="noopener">
+          💬 Free Key &amp; API Help (WhatsApp)
         </a>
-        <a class="btn btn-outline" href="#demo">
-          ▶ Watch Demo
+        <a class="btn btn-outline" href="#modules">
+          ✨ See What’s New in v3.2
         </a>
       </div>
 
       <div class="hero-meta">
-        Direct Installer: <strong>HKMetaFlow_Pro_v3.1_Setup.exe</strong> &nbsp;•&nbsp; <strong>8 Formats (JPG/PNG/EPS/AI/SVG/MP4/MOV/MKV)</strong> &nbsp;•&nbsp; <strong>Zero Credit Limit</strong> &nbsp;•&nbsp; Free API &amp; Microstock Support
+        Direct Installer: <strong>HKMetaFlow_Pro_v3.2_Setup.exe</strong> &nbsp;•&nbsp; <strong>100% Free Forever (৳0)</strong> &nbsp;•&nbsp; <strong>Offline Upscaler &amp; Remove BG</strong> &nbsp;•&nbsp; Smooth Auto-Update from v3.0 / v3.1
       </div>
 
-      <!-- Live Visitor & Download Counter Stats Bar -->
+      <!-- Live Visitor & Download Counters (Same Namespace = Preserves Old Counts!) -->
       <div class="stats-grid">
         <div class="stat-card live">
           <div class="stat-val" id="visitorCount">...</div>
@@ -899,58 +1028,136 @@
           <div class="stat-lbl"><span class="live-pill"></span> Total App Downloads</div>
         </div>
         <div class="stat-card gold-stat">
-          <div class="stat-val">100 + 1 Mo</div>
-          <div class="stat-lbl">Free Files + 1st Month Free</div>
+          <div class="stat-val">100% FREE</div>
+          <div class="stat-lbl">Zero Subscription • ৳0 Cost</div>
         </div>
-        <div class="stat-card">
-          <div class="stat-val">5 CSVs</div>
-          <div class="stat-lbl">Top Stock Marketplaces</div>
+        <div class="stat-card cobalt-stat">
+          <div class="stat-val">3 Modules</div>
+          <div class="stat-lbl">Meta + Upscaler + Remove BG</div>
         </div>
       </div>
 
       <div class="market-strip">
-        <div class="market-pill"><span>●</span> Adobe Stock</div>
-        <div class="market-pill"><span>●</span> Shutterstock (JPG Smart)</div>
+        <div class="market-pill"><span>●</span> Adobe Stock (21 Categories)</div>
+        <div class="market-pill"><span>●</span> Shutterstock (26 Exact Categories)</div>
         <div class="market-pill"><span>●</span> iStock / Getty</div>
-        <div class="market-pill"><span>●</span> Freepik / Magnific (New ;)</div>
+        <div class="market-pill"><span>●</span> Freepik / Magnific (;)</div>
         <div class="market-pill"><span>●</span> Vecteezy</div>
       </div>
     </div>
   </section>
 
-  <!-- 2-Screenshot Showcase Section -->
+  <!-- 3-Module Creative Studio Overview -->
+  <section id="modules">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-tag">All-in-One v3.2 Studio</div>
+        <h2>এক সফটওয়্যারেই সম্পূর্ণ মাইক্রোস্টক ওয়ার্কফ্লো</h2>
+        <p>ছবি আপস্কেল করুন, ব্যাকগ্রাউন্ড রিমুভ করুন, তারপর ১ ক্লিকেই <strong>Send → Metadata Pro</strong> চেপে ৫টি মার্কেটপ্লেসের CSV ও 5-Star XMP রেডি করুন।</p>
+      </div>
+
+      <div class="studio-grid">
+        <div class="studio-card mod-meta">
+          <span class="mod-chip em">Module 1 • Smart SEO</span>
+          <h3>Metadata Pro</h3>
+          <p>৫টি ফ্রি Gmail API Auto-Switch, 8টি ফরম্যাট এবং উন্নত অ্যান্টি-রিজেকশন SEO ভ্যালিডেটরসহ সরাসরি ফাইলের ভেতরে 5-Star EXIF/IPTC/XMP এম্বেড।</p>
+          <ul class="plan-list" style="margin-bottom:14px;">
+            <li>JPG, PNG, EPS, AI, SVG, MP4, MOV &amp; MKV</li>
+            <li>Adobe Stock (21) ও Shutterstock (26) স্মার্ট ক্যাটাগরি</li>
+            <li>Freepik/Magnific সেমিকোলন CSV ও ওয়ার্ড-সেফ টাইটেল</li>
+            <li>হাইফেন/স্পেস থাকলেও নির্ভুল EPS+JPG পেয়ারিং</li>
+          </ul>
+          <div class="mod-foot">5 Free Gmail API Slots • Resume Mode</div>
+        </div>
+
+        <div class="studio-card mod-up">
+          <span class="mod-chip cb">Module 2 • New Offline</span>
+          <h3>HK Pro Image Upscaler</h3>
+          <p>কোনো ইন্টারনেট বা API খরচ ছাড়াই Natural HD আপস্কেলিং—প্লাস্টিক/মোমের মতো লুক ছাড়াই আসল টেক্সচার ধরে রেখে Adobe Stock Safe JPG তৈরি করে।</p>
+          <ul class="plan-list" style="margin-bottom:14px;">
+            <li>Auto Sweet Spot (12–24 MP), 2x HD ও 4x Ultra HD</li>
+            <li>Hard Max Size Cap (4–42 MB) ও Min MP Floor (4–16 MP)</li>
+            <li>Original Texture Blend (0–60%) ও Luminance Clarity</li>
+            <li>Q100 4:4:4 Baseline JPG + 300 DPI sRGB</li>
+          </ul>
+          <div class="mod-foot" style="color:var(--cobalt-light);">100% Offline • Zero Trial Limit</div>
+        </div>
+
+        <div class="studio-card mod-bg">
+          <span class="mod-chip gd">Module 3 • New Offline</span>
+          <h3>Remove BG (32-bit PNG)</h3>
+          <p>পরিষ্কার 32-bit স্বচ্ছ PNG কাটআউট—সাধারণ প্রোডাক্ট/মানুষের পাশাপাশি আগুন, গ্লো ও ধোঁয়ার জন্য রয়েছে বিশেষ White-BG ও Black-BG Unmult মোড।</p>
+          <ul class="plan-list" style="margin-bottom:14px;">
+            <li>Studio Cutout, White-BG Fire/Glow ও Black-BG Unmult</li>
+            <li>Auto-Detect White-BG Fire/Glow ও True-Color Recovery</li>
+            <li>Live Halo Inspector (Black / White / Red Mask / Checker)</li>
+            <li>Re-Apply, Auto-Crop (3% Pad) ও 4MP PNG Guard</li>
+          </ul>
+          <div class="mod-foot" style="color:var(--gold-soft);">100% Offline • Zero Trial Limit</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-Screenshot Showcase -->
   <section id="preview">
     <div class="container">
       <div class="sec-head">
         <div class="sec-tag">Interface Preview</div>
-        <h2>Clean Studio Workspace &amp; Cloud License Manager</h2>
-        <p>Click any screenshot to view full size. Built for high-volume microstock contributors.</p>
+        <h2>নতুন v3.2 ডার্ক স্টুডিও ইন্টারফেস ও ৪টি স্ক্রিনশট</h2>
+        <p>যেকোনো স্ক্রিনশটে ক্লিক করে বড় করে দেখতে পারবেন। Deep Carbon Graphite, Royal Cobalt, Emerald ও Gold থিমে সাজানো।</p>
       </div>
 
       <div class="showcase-grid">
         <div class="shot-card">
           <div class="shot-top">
-            <div class="shot-title">1. HKMetaFlow Pro v3.1 — Main Dashboard</div>
+            <div class="shot-title">1. Metadata Pro — Main Workspace</div>
             <div class="shot-badge">5 Gmail API Slots</div>
           </div>
-          <div class="shot-img-wrap" onclick="openLightbox('app-home.png', 'HKMetaFlow Pro v3.1 Main Dashboard')">
-            <img src="app-home.png" alt="HKMetaFlow Pro v3.1 Main Application Interface" loading="lazy" />
+          <div class="shot-img-wrap" onclick="openLightbox('app-home.png', 'HKMetaFlow Pro v3.2 Metadata Pro')">
+            <img src="app-home.png" alt="HKMetaFlow Pro Metadata Pro Interface" loading="lazy" onerror="handleImgFallback(this, 'app-home.png')" />
           </div>
           <div class="shot-caption">
-            Manage 5 isolated Gmail API keys with auto-switching, custom AI commands, Resume Mode, 5 marketplace CSV exports, and 1-click 5-Star XMP metadata embedding.
+            Manage 5 isolated Gmail API keys with auto-switching, custom AI commands, Resume Mode, 5 marketplace CSV exports, and verified 5-Star XMP embedding.
           </div>
         </div>
 
         <div class="shot-card">
           <div class="shot-top">
-            <div class="shot-title">2. Cloud License &amp; Hardware ID Manager</div>
-            <div class="shot-badge">Instant Activation</div>
+            <div class="shot-title">2. HK Pro Image Upscaler (New in v3.2)</div>
+            <div class="shot-badge new-cb">Adobe Safe 4–100 MP</div>
           </div>
-          <div class="shot-img-wrap" onclick="openLightbox('license-home.png', 'HKMetaFlow Pro v3.1 Online License Manager')">
-            <img src="license-home.png" alt="HKMetaFlow Pro v3.1 Cloud License Activation Window" loading="lazy" />
+          <div class="shot-img-wrap" onclick="openLightbox('upscaler-home.png', 'HKMetaFlow Pro v3.2 Image Upscaler')">
+            <img src="upscaler-home.png" alt="HKMetaFlow Pro v3.2 Image Upscaler Interface" loading="lazy" onerror="handleImgFallback(this, 'upscaler-home.png')" />
           </div>
           <div class="shot-caption">
-            Hardware-bound Machine ID stays identical even after reinstalling Windows. Activate Monthly, Yearly, or Lifetime keys online in seconds with direct WhatsApp support.
+            Offline Natural HD Studio with Original Texture Blend, Luminance Clarity, optional Pre-Denoise &amp; Fine Film Grain, hard MB/MP sliders, and Live Output Verification.
+          </div>
+        </div>
+
+        <div class="shot-card">
+          <div class="shot-top">
+            <div class="shot-title">3. Pro Background Remover (New in v3.2)</div>
+            <div class="shot-badge new-cb">32-bit Halo-Free PNG</div>
+          </div>
+          <div class="shot-img-wrap" onclick="openLightbox('removebg-home.png', 'HKMetaFlow Pro v3.2 Remove BG PNG')">
+            <img src="removebg-home.png" alt="HKMetaFlow Pro v3.2 Background Remover Interface" loading="lazy" onerror="handleImgFallback(this, 'removebg-home.png')" />
+          </div>
+          <div class="shot-caption">
+            Cutout Mode selector (Studio Cutout, White-BG Fire/Glow &amp; Black-BG Unmult), Auto-Detect Fire/Glow, Guided Edge Snap, Deep Trimap Matting &amp; Live Halo Inspector.
+          </div>
+        </div>
+
+        <div class="shot-card">
+          <div class="shot-top">
+            <div class="shot-title">4. Hardware ID &amp; Free License Manager</div>
+            <div class="shot-badge">100% Free Key</div>
+          </div>
+          <div class="shot-img-wrap" onclick="openLightbox('license-home.png', 'HKMetaFlow Pro Cloud License Manager')">
+            <img src="license-home.png" alt="HKMetaFlow Pro Cloud License Manager" loading="lazy" onerror="handleImgFallback(this, 'license-home.png')" />
+          </div>
+          <div class="shot-caption">
+            Stable Hardware Machine ID (improved Windows detection with retry &amp; desktop compatibility). Message on WhatsApp anytime for a free activation key or API help.
           </div>
         </div>
       </div>
@@ -961,9 +1168,9 @@
   <section id="demo">
     <div class="container">
       <div class="sec-head">
-        <div class="sec-tag">Live Video Tutorial</div>
+        <div class="sec-tag">Video Tutorial</div>
         <h2>See HKMetaFlow Pro in Action</h2>
-        <p>Watch the full workflow — from folder selection and API setup to verified CSVs and embedded JPG/PNG/EPS/AI/SVG &amp; MP4/MOV/MKV metadata.</p>
+        <p>Watch the core workflow — folder selection, 5-slot Gmail API setup, CSV generation &amp; direct 5-Star EXIF/IPTC/XMP embedding.</p>
       </div>
 
       <div class="video-shell">
@@ -977,7 +1184,7 @@
           </iframe>
         </div>
         <div class="video-foot">
-          <span>Full step-by-step walkthrough by Hridoy Khan</span>
+          <span>Step-by-step walkthrough by Hridoy Khan</span>
           <a class="btn btn-outline btn-sm" href="https://youtu.be/jVv4VWrYvz4" target="_blank" rel="noopener">
             Open on YouTube ↗
           </a>
@@ -986,266 +1193,272 @@
     </div>
   </section>
 
-  <!-- 5-Slot Unlimited API & Anti-Rejection SEO Spotlight -->
+  <!-- 5-Slot API & v3.2 Engine Spotlight -->
   <section id="unlimited-seo">
     <div class="container">
       <div class="sec-head">
-        <div class="sec-tag">5-Slot Unlimited Power &amp; Pro SEO</div>
-        <h2>ক্রেডিট শেষ হওয়ার ভয় ছাড়াই আনলিমিটেড ফাইল + Anti-Rejection SEO</h2>
-        <p>অন্য টুলে ক্রেডিট শেষ হলেই আবার টাকা দিতে হয় — কিন্তু HKMetaFlow Pro v3.1-এ ৫টি ফ্রি Gmail API দিয়ে আনলিমিটেড ফাইল প্রসেস করতে পারবেন নিশ্চিন্তে।</p>
+        <div class="sec-tag">Smart Workflow &amp; Upgraded Engines</div>
+        <h2>ক্রেডিট ছাড়াই আনলিমিটেড কাজ + আরও শক্তিশালী SEO ও ইমেজ টুল</h2>
+        <p>v3.2-এ আগের সব ফিচারের পাশাপাশি যোগ হয়েছে অফলাইন আপস্কেলার, ফায়ার-সেফ ব্যাকগ্রাউন্ড রিমুভার এবং আরও নির্ভুল ক্যাটাগরি ও ডিডুপ রুল।</p>
       </div>
 
       <div class="spotlight-grid">
         <div class="spotlight-card em-card">
-          <span class="spot-pill em">⚡ ZERO CREDIT EXPIRY • UNLIMITED FILES</span>
-          <h3>৫-স্লট ফ্রি Gmail API Auto-Switch — আনলিমিটেড মেটাডেটা!</h3>
+          <span class="spot-pill em">⚡ 5 FREE GMAIL API • ANTI-REJECTION SEO</span>
+          <h3>স্মার্ট ক্যাটাগরি ও ডুপ্লিকেট-ফ্রি মেটাডেটা ইঞ্জিন</h3>
           <p>
-            কোনো ক্রেডিট কাউন্টার বা ফাইল লিমিট নেই। আপনার ৫টি ফ্রি Gmail API Key একবার বসিয়ে রাখলেই প্রতিদিন হাজার হাজার ফাইল প্রসেস করতে পারবেন এক টাকাও বাড়তি খরচ ছাড়া।
+            v3.2-এর Python ভ্যালিডেটর প্রতিটি টাইটেল, কিওয়ার্ড ও ক্যাটাগরি রিভিউ করে যাতে ভুল ট্যাগ বা স্প্যাম ডুপ্লিকেটের ঝুঁকি কমে।
           </p>
           <ul class="plan-list" style="margin-bottom:0;">
-            <li><strong>Smart Auto-Switch:</strong> ১ নম্বর API-এর ডেইলি লিমিট শেষ হলেই অ্যাপ নিজে থেকেই ২ → ৩ → ৪ → ৫ নম্বর স্লটে চলে যায়।</li>
-            <li><strong>1-Click Get Key:</strong> প্রতিটি স্লটের পাশে আলাদা ব্রাউজার লগইন বাটন—সহজেই ৫টি ফ্রি API Key তৈরি করা যায়।</li>
-            <li><strong>Resume Mode (0 API Waste):</strong> মাঝপথে বন্ধ হলেও পরেরবার বাকি ফাইল থেকেই শুরু হয়, আগের ডেটা থেকে ০ API খরচে JPG এম্বেড হয়।</li>
-            <li><strong>API Key বানাতে না পারলেও সাহায্য করা হবে:</strong> WhatsApp-এ মেসেজ দিলেই আমরাই ফ্রি গাইড করে সেটআপ করে দেব।</li>
+            <li><strong>21 Adobe &amp; 26 Shutterstock Validators:</strong> সচেতনতা দিবস/ব্রেইল ব্যাজে ভুল <em>Nature</em> বা <em>Holidays</em> ক্যাটাগরি আটকে সঠিক ক্যাটাগরি বসায়।</li>
+            <li><strong>Expanded Word-Family Dedup:</strong> <em>cook/cooking/cookery, inclusive/inclusion, whisk/whisking, blind/blindness, impaired/impairment, prep/preparation</em> এবং বানান ফিক্স (<em>confectionary → confectionery</em>)।</li>
+            <li><strong>Smart EPS+JPG Pairing:</strong> ফাইলের নামে স্পেস, হাইফেন বা ব্র্যাকেট আলাদা হলেও জোড়া নির্ভুলভাবে চিনে নেয়।</li>
+            <li><strong>Word-Safe Freepik Titles:</strong> ১০০ অক্ষরের সীমায় <em>and, with, of, showing</em>-এর মতো অসম্পূর্ণ শব্দ ঝুলে থাকা বন্ধ করে।</li>
           </ul>
         </div>
 
-        <div class="spotlight-card gd-card">
-          <span class="spot-pill gd">🎯 PRO ANTI-REJECTION SEO ENGINE</span>
-          <h3>মাইক্রোস্টক র‍্যাঙ্কিং-ভিত্তিক Anti-Rejection SEO Validator</h3>
+        <div class="spotlight-card cb-card">
+          <span class="spot-pill cb">🎨 OFFLINE UPSCALER &amp; TRUE-COLOR REMOVE BG</span>
+          <h3>প্লাস্টিক লুক ছাড়া HD আপস্কেল ও হ্যালো-ফ্রি 32-bit PNG</h3>
           <p>
-            ভুল ট্যাগ বা স্প্যাম কিওয়ার্ডে যেন ফাইল রিজেক্ট না হয়—সেজন্য v3.1-এ রয়েছে কঠোর Python কোয়ালিটি গেট, যা প্রতিটি টাইটেল, ট্যাগ ও ক্যাটাগরি ১০০% নিখুঁত করে।
+            একবার ওয়ান-ক্লিক ইঞ্জিন সেটআপ করলেই আজীবন ইন্টারনেট ছাড়াই চলবে—কোনো API কি বা ট্রায়াল কাউন্ট খরচ হবে না।
           </p>
           <ul class="plan-list" style="margin-bottom:0;">
-            <li><strong>Top-10 Subject-First Weight:</strong> ছবির আসল সাবজেক্ট ও বায়ার কিওয়ার্ড প্রথম ১০টি পজিশনে বসে, জেনেরিক শব্দ (vector, icon, set) যায় শেষে।</li>
-            <li><strong>Zero Rejection Guard:</strong> 2D ভেক্টরে ভুয়া 3D ট্যাগ ব্লক, Trademark ব্লক, জোড়া শব্দ স্প্লিট ও ডুপ্লিকেট রুট অটো বাদ দেয়।</li>
-            <li><strong>Anti-Cannibalization Memory:</strong> একই ফোল্ডারে অনেক সিমিলার আইকন থাকলেও প্রতিটি ফাইলে ইউনিক টাইটেল তৈরি করে।</li>
-            <li><strong>Direct 5-Star EXIF/IPTC/XMP Embed:</strong> JPG, PNG, EPS, AI, SVG ও ভিডিওর ভেতর সরাসরি ৫-স্টারসহ টাইটেল-ট্যাগ এম্বেড ও ভেরিফাই করে।</li>
+            <li><strong>Natural HD Studio:</strong> Ringing-free supersampling + Original Texture Blend (25% ডিফল্ট) ও Luminance Clarity আসল টেক্সচার ধরে রাখে।</li>
+            <li><strong>True-Color White-BG Fire/Glow:</strong> আগুনের লালচে-কমলা/সোনালি রঙ অক্ষত রেখে ধোঁয়া পরিষ্কার করে ও ছায়াযুক্ত সাদা প্যানেলে ছিদ্র/দাগ বন্ধ করে।</li>
+            <li><strong>VFX Black-BG Unmult + Live Halo Inspector:</strong> কালো ব্যাকগ্রাউন্ডের আগুন/স্পার্কের জন্য নিখুঁত আনমাল্ট এবং Black/White/Red Mask প্রিভিউ।</li>
+            <li><strong>1-Click Studio Pipeline:</strong> আপস্কেল বা Remove BG শেষ করেই <strong>Send → Metadata Pro</strong> চেপে সরাসরি ট্যাগিং শুরু করুন।</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Pro Features Section -->
+  <!-- Detailed Features Grid -->
   <section id="features">
     <div class="container">
       <div class="sec-head">
-        <div class="sec-tag">What’s New in v3.1</div>
-        <h2>Engineered for Higher Acceptance &amp; Better Stock Rankings</h2>
-        <p>Every rule inside v3.1 is built to prevent spam rejections, embed cleanly into all 8 formats, and maximize stock search rankings.</p>
+        <div class="sec-tag">What’s New in v3.2</div>
+        <h2>সম্পূর্ণ আপগ্রেডেড ফিচার তালিকা</h2>
+        <p>মাইক্রোস্টক কন্ট্রিবিউটরদের বাস্তব পরীক্ষার ভিত্তিতে প্রতিটি আপডেট তৈরি করা হয়েছে।</p>
       </div>
 
       <div class="feat-grid">
         <div class="feat-card">
+          <div class="feat-icon">🔍</div>
+          <h3>HK Pro Image Upscaler (Offline)</h3>
+          <p>Exports Adobe Stock safe baseline JPGs (<code>4–100 MP</code>, hard cap <code>4–42 MB</code>, <code>Q100 4:4:4</code>, <code>300 DPI sRGB</code>) with Natural HD texture blending &amp; spotless white snap.</p>
+        </div>
+
+        <div class="feat-card">
+          <div class="feat-icon">✂️</div>
+          <h3>Pro Background Remover (PNG)</h3>
+          <p>32-bit RGBA transparent PNGs with 3 modes: Studio Cutout, Fire/Glow/Smoke (White BG) &amp; Black BG Unmult, Auto-Detect Fire/Glow, Deep Trimap Matting &amp; Import Upgrade Pack.</p>
+        </div>
+
+        <div class="feat-card">
           <div class="feat-icon">🎯</div>
-          <h3>Pro Anti-Rejection SEO Validator</h3>
-          <p>Splits joined compound words, removes word-family duplicates, blocks trademarks &amp; false 3D terms on 2D vectors, and ranks your top 10 literal subject keywords first.</p>
+          <h3>Upgraded SEO &amp; Smart Categories</h3>
+          <p>Top-10 subject-first keywords, trademark &amp; false-3D blocks, expanded word-family dedup, Nature/Holiday drift guards, and full 21 Adobe / 26 Shutterstock validators.</p>
         </div>
 
         <div class="feat-card">
           <div class="feat-icon">⭐</div>
-          <h3>Bulletproof 5-Star JPG/PNG/EPS Embed</h3>
-          <p>Writes Title, Description, Keywords &amp; 5-Star Rating directly into JPG (EXIF + Windows Details + IPTC + XMP), PNG, EPS, AI, SVG &amp; videos — even pairing EPS+JPG with just 1 API call.</p>
-        </div>
-
-        <div class="feat-card">
-          <div class="feat-icon">🔑</div>
-          <h3>5 Free Gmail API Auto-Switch (Unlimited)</h3>
-          <p>ক্রেডিট শেষ হওয়ার কোনো ভয় নেই! Use 5 free Gemini API keys with dedicated browser login slots. When one key hits its daily limit, HKMetaFlow automatically switches to the next.</p>
-        </div>
-
-        <div class="feat-card">
-          <div class="feat-icon">🎬</div>
-          <h3>All 8 Formats: Image, Vector &amp; Video</h3>
-          <p>Full support for <strong>JPG, PNG, EPS, AI, SVG, MP4, MOV &amp; MKV</strong>. Extracts crisp 1280px vector previews and multi-frame keyframes from MP4/MOV/MKV stock videos.</p>
+          <h3>8 Formats &amp; 5-Star Direct Embed</h3>
+          <p>Supports <strong>JPG, PNG, EPS, AI, SVG, MP4, MOV &amp; MKV</strong>. Pure-Python EXIF/IPTC/XMP + Windows Details 5-Star embedding, smart EPS+JPG pairing, and Resume Auto-Embed.</p>
         </div>
 
         <div class="feat-card">
           <div class="feat-icon">📊</div>
-          <h3>Fixed Magnific (;) &amp; Shutterstock JPG CSV</h3>
-          <p>Exports error-free CSVs for Adobe Stock, Shutterstock (auto <code>.jpg</code> naming), Freepik/Magnific (official semicolon <code>;</code> format), iStock/Getty &amp; Vecteezy in one run.</p>
+          <h3>5 Marketplace CSVs (Fixed)</h3>
+          <p>Exports ready-to-upload CSVs for Adobe Stock, Shutterstock (auto <code>.jpg</code>), Freepik/Magnific (semicolon <code>;</code> &amp; clean title trim), iStock/Getty &amp; Vecteezy in one click.</p>
         </div>
 
         <div class="feat-card">
           <div class="feat-icon">🛡️</div>
-          <h3>Nuitka C++ Protected + 1-Click Auto-Update</h3>
-          <p>Compiled to native machine code for speed &amp; security. Resume Mode skips finished files cleanly, and built-in auto-updater installs every new release in 1 click.</p>
+          <h3>Stable HW ID &amp; Smooth Auto-Update</h3>
+          <p>20s PowerShell retry + WMIC fallback + desktop compatibility keeps Machine ID steady. Nuitka-protected binary with silent in-app updates that close old helpers cleanly.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Special Offers & Pricing Section -->
+  <!-- 100% Free Forever Section (Replaces old paid pricing!) -->
   <section id="pricing">
     <div class="container">
       <div class="sec-head">
-        <div class="sec-tag">New Easy-Choice Pricing &amp; First-Time Offer</div>
-        <h2>সহজ বাজেট প্ল্যান — ক্রেডিট ছাড়াই আনলিমিটেড ফাইল!</h2>
-        <p>Every new user gets <strong>100 Free Files + 1 Month FREE Key</strong> via WhatsApp (<strong>01742-800056</strong>) — আর রেগুলার প্ল্যান শুরু মাত্র <strong>৳150</strong> থেকে, সাথে সবচেয়ে বড় আকর্ষণ <strong>Lifetime ৳2,000</strong>!</p>
+        <div class="sec-tag">100% Free Announcement</div>
+        <h2>কোনো সাবস্ক্রিপশন নেই — HKMetaFlow Pro এখন সম্পূর্ণ ফ্রি (৳0)!</h2>
+        <p>আগে যে ফিচারগুলোর জন্য মাসিক/বাৎসরিক/লাইফটাইম ফি নেওয়া হতো, এখন সেই পুরো <strong>v3.2 Studio</strong> সবার জন্য একদম ফ্রি করে দেওয়া হয়েছে।</p>
       </div>
 
-      <!-- First-Time User 1 Month Free License Callout -->
-      <div class="bonus-banner">
-        <div class="bonus-banner-text">
-          <h3>🎁 First-Time User Special Gift: 100 Free Files + 1 Month Active Pro Key FREE!</h3>
-          <p>Install v3.1 to test <strong>100 free files</strong> right away, and send an SMS on WhatsApp (<strong>01742-800056</strong>) to receive your <strong>1-Month Free Active Key</strong> + free API Key setup help at ৳0 cost.</p>
+      <div class="free-hero-banner">
+        <div>
+          <h3>🎁 সব ফিচারই ৳0 — ফ্রি লাইসেন্স কী ও API সেটআপে WhatsApp-এ নক দিন!</h3>
+          <p>
+            ইনস্টল করলেই <strong>Image Upscaler</strong> ও <strong>Remove BG</strong> আজীবন অফলাইনে ফ্রি (কোনো লিমিট নেই), আর <strong>Metadata Pro</strong>-তে সাথে সাথেই <strong>১০০টি ফাইল ফ্রি</strong> পাবেন। ১০০ ফাইল শেষ হলে বা শুরুতেই ফ্রি লাইসেন্স কী ও ৫টি ফ্রি Gemini API Key সেটআপ নিতে সরাসরি WhatsApp (<strong>01742-800056</strong>)-এ মেসেজ দিন—এক টাকাও লাগবে না!
+          </p>
         </div>
-        <a class="btn btn-wa" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20am%20a%20new%20user%20and%20want%20to%20claim%20my%201%20Month%20FREE%20Active%20License%20Key%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
-          💬 SMS on WhatsApp for 1 Month Free Key
+        <a class="btn btn-wa" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20to%20get%20my%20FREE%20License%20Key%20and%20API%20setup%20for%20HKMetaFlow%20Pro%20v3.2." target="_blank" rel="noopener">
+          💬 Get Free Key on WhatsApp
         </a>
       </div>
 
-      <div class="pricing-grid">
-        <!-- Free Trial + First-Time 1 Month Free -->
-        <div class="price-card">
-          <div class="ribbon-tag ribbon-green">🎁 First-Time User Free</div>
-          <div class="plan-name">Free Trial + 1 Month Free</div>
-          <div class="plan-desc">Get 100 free files instantly plus a 1-month active Pro key free for first-time users.</div>
-          <div class="price-row">
-            <div class="price-now" style="color:var(--emerald-bright);">৳0</div>
-          </div>
-          <div class="price-period">100 Free Files + 1 Month Active Key Free</div>
-          <span class="save-pill">SMS on WhatsApp to Claim Free Key</span>
+      <div class="free-grid">
+        <div class="free-card highlight-em">
+          <div class="ribbon-tag ribbon-green">Free Forever</div>
+          <div class="plan-name">Metadata Pro</div>
+          <div class="plan-desc">৫টি ফ্রি Gmail API দিয়ে আনলিমিটেড মেটাডেটা, CSV ও 5-Star XMP।</div>
+          <div class="price-now">৳0</div>
+          <div class="price-period">100 Files Instant • Free Key via WhatsApp</div>
           <ul class="plan-list">
-            <li>100 Files Free Immediately After Install</li>
-            <li>1 Month Active Pro Key 100% FREE (New Users)</li>
-            <li>All 8 Formats (JPG/PNG/EPS/AI/SVG/MP4/MOV/MKV)</li>
-            <li>5 Marketplace CSVs + 5-Star Direct Embed</li>
-            <li>Free API Key Setup Help (01742-800056)</li>
-          </ul>
-          <div class="card-btn-stack">
-            <a class="btn btn-wa" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20am%20a%20new%20user%20and%20want%20to%20claim%20my%201%20Month%20FREE%20Active%20License%20Key%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
-              💬 Claim 1 Month Free Key
-            </a>
-            <a class="btn btn-outline btn-sm dl-trigger" href="https://www.dropbox.com/scl/fi/6zixcs1uv0mgbjo009pun/HKMetaFlow_Pro_v3.1_Setup.exe?rlkey=44a3dz8knemff5c9lo4cqtbaj&st=40x0hi7v&dl=1">
-              ⬇ Download v3.1 First
-            </a>
-          </div>
-        </div>
-
-        <!-- 1 Month Starter Offer (৳150) -->
-        <div class="price-card">
-          <div class="ribbon-tag ribbon-green">Easy Start • Budget</div>
-          <div class="plan-name">1 Month Pro</div>
-          <div class="plan-desc">কম বাজেটে আনলিমিটেড ফাইল — ক্রেডিট শেষ হওয়ার কোনো ঝামেলা নেই।</div>
-          <div class="price-row">
-            <div class="price-old">৳250</div>
-            <div class="price-now" style="color:var(--emerald-bright);">৳150</div>
-          </div>
-          <div class="price-period">30 Days Full Unlimited Access</div>
-          <span class="save-pill">Special Price: Only ৳150 / Month</span>
-          <ul class="plan-list">
-            <li>Unlimited Files (5 Free Gmail API Slots)</li>
-            <li>Pro Anti-Rejection SEO Validator</li>
+            <li>5 Free Gmail API Auto-Switch</li>
             <li>All 8 Formats + 5 Marketplace CSVs</li>
-            <li>Verified 5-Star EXIF/IPTC/XMP Embed</li>
-            <li>Free API Key &amp; Microstock Support</li>
+            <li>Direct 5-Star EXIF/IPTC/XMP Embed</li>
+            <li>Free Unlimited Key on WhatsApp</li>
           </ul>
-          <a class="btn btn-primary" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20to%20buy%20the%201%20Month%20Pro%20Key%20(150%20BDT)%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
-            Order 1 Month — ৳150
+          <a class="btn btn-emerald btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20please%20send%20me%20a%20FREE%20License%20Key%20for%20HKMetaFlow%20Pro%20v3.2." target="_blank" rel="noopener">
+            Claim Free Key
           </a>
         </div>
 
-        <!-- 1 Year Smart Offer (৳800) -->
-        <div class="price-card featured">
-          <div class="ribbon-tag ribbon-green">🔥 Best Value • Save ৳400</div>
-          <div class="plan-name">1 Year Pro</div>
-          <div class="plan-desc">মাসে মাত্র ৳67! নিয়মিত কন্ট্রিবিউটরদের জন্য সেরা বাৎসরিক প্ল্যান।</div>
-          <div class="price-row">
-            <div class="price-old">৳1,200</div>
-            <div class="price-now" style="color:var(--emerald-bright);">৳800</div>
-          </div>
-          <div class="price-period">Full 12 Months Unlimited Pro</div>
-          <span class="save-pill">New Offer: Only ৳800 (Regular ৳1,200)</span>
+        <div class="free-card">
+          <div class="ribbon-tag ribbon-blue">Offline • No Limit</div>
+          <div class="plan-name">Image Upscaler</div>
+          <div class="plan-desc">ইন্টারনেট বা API ছাড়াই Natural HD আপস্কেলিং।</div>
+          <div class="price-now" style="color:var(--cobalt-light);">৳0</div>
+          <div class="price-period">No Trial Limit • Zero API Cost</div>
           <ul class="plan-list">
-            <li>Unlimited Files for 1 Full Year</li>
-            <li>5-Slot Free Gmail API Auto-Switch</li>
-            <li>All Free v3.x Auto-Updates Included</li>
-            <li>Survives Windows Reinstall (HW ID)</li>
-            <li>Full Microstock &amp; API Setup Help</li>
+            <li>Adobe Stock Safe (4–100 MP, ≤42 MB)</li>
+            <li>Original Texture Blend &amp; Clarity</li>
+            <li>Q100 4:4:4 JPG + 300 DPI sRGB</li>
+            <li>1-Click Send → Metadata Pro</li>
           </ul>
-          <a class="btn btn-primary" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20to%20buy%20the%201%20Year%20Pro%20Key%20(800%20BDT)%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
-            Order 1 Year — ৳800
+          <a class="btn btn-primary btn-sm dl-trigger" href="https://www.dropbox.com/scl/fi/veac80ri9ltyuj3d9gf1d/HKMetaFlow_Pro_v3.2_Setup.exe?rlkey=scmivmk888g36555alau7apmu&st=d0e1toal&dl=1">
+            ⬇ Download Free
           </a>
         </div>
 
-        <!-- Lifetime Pro (Biggest Attraction ৳2,000) -->
-        <div class="price-card gold-featured">
-          <div class="ribbon-tag ribbon-gold">👑 সবচেয়ে বড় আকর্ষণ • Lifetime VIP</div>
-          <div class="plan-name">Lifetime Pro VIP</div>
-          <div class="plan-desc">একবার পেমেন্ট, আজীবন রিনিউয়ালের চিন্তা শেষ — আমাদের সবচেয়ে জনপ্রিয় অফার!</div>
-          <div class="price-row">
-            <div class="price-old">৳3,500</div>
-            <div class="price-now" style="color:var(--gold-soft);">৳2,000</div>
-          </div>
-          <div class="price-period">One-Time Payment • Forever Unlimited</div>
-          <span class="save-pill" style="background:rgba(212,175,55,0.16);color:var(--gold-soft);border-color:rgba(212,175,55,0.35);">Zero Monthly/Yearly Renewal</span>
+        <div class="free-card">
+          <div class="ribbon-tag ribbon-blue">Offline • No Limit</div>
+          <div class="plan-name">Remove BG (PNG)</div>
+          <div class="plan-desc">পরিষ্কার 32-bit transparent PNG ও ফায়ার/গ্লো মোড।</div>
+          <div class="price-now" style="color:var(--cobalt-light);">৳0</div>
+          <div class="price-period">No Trial Limit • Zero API Cost</div>
           <ul class="plan-list">
-            <li><strong>Unlimited Files Forever</strong> (Zero Credits)</li>
-            <li>All Future v3.x / v4.x Auto-Updates Free</li>
-            <li>Hardware ID Lock (Safe Windows Reinstall)</li>
-            <li>All 8 Formats + 5 Marketplaces + 5-Star Embed</li>
-            <li><strong>VIP Microstock + Free 5-API Setup Help</strong></li>
+            <li>Studio, White-BG Fire &amp; Black-BG Unmult</li>
+            <li>Auto-Detect White-BG Fire/Glow</li>
+            <li>Live Halo Inspector &amp; Re-Apply</li>
+            <li>Import Upgrade Pack Support</li>
           </ul>
-          <a class="btn btn-gold" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20want%20to%20buy%20the%20Lifetime%20Pro%20VIP%20Key%20(2000%20BDT)%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
-            👑 Order Lifetime — ৳2,000
+          <a class="btn btn-primary btn-sm dl-trigger" href="https://www.dropbox.com/scl/fi/veac80ri9ltyuj3d9gf1d/HKMetaFlow_Pro_v3.2_Setup.exe?rlkey=scmivmk888g36555alau7apmu&st=d0e1toal&dl=1">
+            ⬇ Download Free
+          </a>
+        </div>
+
+        <div class="free-card highlight-gd">
+          <div class="ribbon-tag ribbon-gold">Direct WhatsApp</div>
+          <div class="plan-name">API &amp; Full Support</div>
+          <div class="plan-desc">API Key সেটআপ ও মাইক্রোস্টক সংক্রান্ত যেকোনো সাহায্য।</div>
+          <div class="price-now" style="color:var(--gold-soft);">FREE</div>
+          <div class="price-period">WhatsApp Helpline: 01742-800056</div>
+          <ul class="plan-list">
+            <li>5 Free Gemini API Key Setup Help</li>
+            <li>Free License Activation Support</li>
+            <li>CSV Upload &amp; XMP Troubleshooting</li>
+            <li>Microstock Workflow Guidance</li>
+          </ul>
+          <a class="btn btn-gold btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20need%20help%20with%20API%20Keys%20or%20support%20for%20HKMetaFlow%20Pro%20v3.2." target="_blank" rel="noopener">
+            💬 Contact Now
           </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Dedicated Microstock & Free API Key Setup Support Section -->
+  <!-- Zero-Error Auto-Update Guide for Existing Users (v3.0 / v3.1) -->
+  <section id="update">
+    <div class="container">
+      <div class="update-panel">
+        <div class="sec-tag">Existing Users Upgrade Guide</div>
+        <h2 style="font-size:clamp(1.45rem,2.8vw,2rem);font-weight:800;margin-bottom:6px;">
+          পুরোনো ইউজারদের জন্য (v3.0 / v3.1 → v3.2) সহজ Auto-Update
+        </h2>
+        <p style="color:#CBD5E1;font-size:0.93rem;">
+          নতুন ইনস্টলারটিতে <strong>Auto-Close</strong> ও <strong>Folder Exists Warning Fix</strong> যুক্ত আছে—তাই কোনো ফাইল লক এরর ছাড়াই আগের ভার্সনের ওপর পরিষ্কারভাবে আপগ্রেড হবে, আর আপনার সেভ করা ৫টি API Key ও সেটিংস অক্ষত থাকবে।
+        </p>
+
+        <div class="update-steps">
+          <div class="update-step">
+            <div class="step-num">1</div>
+            <h3>অ্যাপটি খুলুন / Check Update</h3>
+            <p>পুরোনো v3.0 বা v3.1 অ্যাপটি খুললেই স্বয়ংক্রিয়ভাবে নতুন আপডেট পপআপ আসবে; না এলে ওপরের <strong>Check Update</strong> বাটনে ক্লিক করুন।</p>
+          </div>
+          <div class="update-step">
+            <div class="step-num">2</div>
+            <h3>Update Now চাপুন</h3>
+            <p><strong>Update Now (Auto Install)</strong>-এ ক্লিক করলে সরাসরি নতুন <code>v3.2</code> ইনস্টলার ডাউনলোড হয়ে পুরোনো অ্যাপ ও হেল্পার প্রসেস নিজে থেকেই বন্ধ করে ইনস্টল হবে।</p>
+          </div>
+          <div class="update-step">
+            <div class="step-num">3</div>
+            <h3>অফলাইন ইঞ্জিন সেটআপ (ঐচ্ছিক)</h3>
+            <p>প্রথমবার <strong>Image Upscaler</strong> বা <strong>Remove BG</strong> ট্যাবে গিয়ে একবার <strong>Install Engine</strong> চাপলেই আজীবন অফলাইনে চলবে। সরাসরি আপডেট আটকালে ওপরের <strong>Download v3.2</strong> থেকে ইনস্টল করে নিন।</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dedicated WhatsApp & Microstock Support -->
   <section id="support">
     <div class="container">
       <div class="support-panel">
         <div style="text-align:center;max-width:780px;margin:0 auto;">
-          <div class="sec-tag">Contributor-First Promise</div>
+          <div class="sec-tag">Free Contributor Helpline</div>
           <h2 style="font-size:clamp(1.55rem,3vw,2.15rem);font-weight:800;margin-bottom:8px;">
-            শুধু সফটওয়্যার নয় — মাইক্রোস্টক ও API Key সেটআপে থাকব আপনার পাশে
+            API Key নেওয়া, ফ্রি লাইসেন্স বা মাইক্রোস্টকের যেকোনো সমস্যায় পাশে আছি
           </h2>
           <p style="color:#CBD5E1;font-size:0.95rem;">
-            বিশেষ করে মাইক্রোস্টকের যত ধরনের প্রবলেম ফেস করবেন—মেটাডেটা, CSV আপলোড, ফাইল ফরম্যাট বা API Key সেটআপ—যা কিছু লাগবে সাধ্যের মধ্যে সরাসরি হেল্প করা হবে।
+            অ্যাপ ইনস্টল, অটো-আপডেট, Gemini API Key তৈরি, CSV আপলোড বা ইমেজ প্রিপারেশন—যেকোনো সহযোগিতার জন্য সরাসরি WhatsApp-এ যোগাযোগ করুন।
           </p>
         </div>
 
         <div class="support-cards">
           <div class="support-subcard">
-            <h3>🛠️ মাইক্রোস্টকের যেকোনো সমস্যায় সরাসরি হেল্প</h3>
+            <h3>🔑 ফ্রি API Key ও অ্যাক্টিভেশন সহায়তা</h3>
             <p>
-              মেটাডেটা জেনারেশন, Adobe Stock / Shutterstock / Magnific / Vecteezy-তে CSV আপলোড, EPS বা JPG ফাইল প্রিপারেশন, Similar Content বা মেটাডেটা রিজেকশন সমাধান—কন্ট্রিবিউটর হিসেবে যেকোনো সমস্যায় সাধ্যের মধ্যে সর্বোচ্চ হেল্প পাবেন।
+              নিজে Google Gemini API Key তৈরি করতে না পারলে কোনো চিন্তা নেই! অ্যাপের ভেতরেই ১-ক্লিক <strong>Get Key</strong> বাটন আছে—আর আটকে গেলে WhatsApp-এ নক দিলেই ধাপে ধাপে <strong>৫টি ফ্রি API Key</strong> ও ফ্রি লাইসেন্স কী সেটআপ করতে সাহায্য করা হবে।
             </p>
             <ul class="plan-list" style="margin-bottom:0;">
-              <li>মেটাডেটা ও ৫টি মার্কেটপ্লেস CSV সাপোর্ট</li>
-              <li>ফাইল এক্সপোর্ট, XMP এম্বেড ও আপলোড গাইডলাইন</li>
-              <li>মাইক্রোস্টক ওয়ার্কফ্লো ও রিজেকশন ফিক্সিং টিপস</li>
+              <li>৫টি আলাদা Gmail স্লট সেটআপ গাইড</li>
+              <li>ফ্রি লাইসেন্স কী অ্যাক্টিভেশন (কোনো চার্জ নেই)</li>
+              <li>Hardware ID ও আপডেট সংক্রান্ত সাহায্য</li>
             </ul>
           </div>
 
           <div class="support-subcard">
-            <h3>🔑 API Key তৈরি করতে না পারলেও সাহায্য করা হবে!</h3>
+            <h3>🛠️ মাইক্রোস্টকের যেকোনো সমস্যায় সহযোগিতা</h3>
             <p>
-              আপনি নতুন হন বা টেকনিক্যাল বিষয় না বোঝেন—কোনো চিন্তা নেই! নিজে Google Gemini API Key তৈরি করতে না পারলে WhatsApp-এ নক দিলেই আমরা ধাপে ধাপে সাহায্য করে আপনার <strong>৫টি ফ্রি API Key</strong> সম্পূর্ণ সেটআপ করে দেব।
+              মেটাডেটা জেনারেশন, Adobe Stock / Shutterstock / Magnific / Vecteezy-তে CSV আপলোড, EPS+JPG পেয়ারিং, Upscaler সেটিংস বা Remove BG (PNG) আউটপুট—সাধ্যের মধ্যে সরাসরি গাইড করা হবে।
             </p>
             <ul class="plan-list" style="margin-bottom:0;">
-              <li>API Key সেটআপ হেল্প ১০০% ফ্রি (কোনো চার্জ নেই)</li>
-              <li>অ্যাপের ভেতরেই ১-ক্লিক <strong>Get Key</strong> বাটন আছে</li>
-              <li>একবার ৫টি কী সেট করলেই আনলিমিটেড ফাইল করা যাবে</li>
+              <li>মেটাডেটা, CSV ও XMP এম্বেডিং সাপোর্ট</li>
+              <li>Upscaler (4–100 MP) ও Remove BG টিপস</li>
+              <li>রিজেকশন ফিক্সিং ও ওয়ার্কফ্লো পরামর্শ</li>
             </ul>
           </div>
         </div>
 
         <div class="support-footer-row">
           <div>
-            <div style="font-weight:800;color:var(--emerald-bright);font-size:1rem;">সরাসরি WhatsApp হেল্পলাইন: 01742-800056</div>
-            <div style="font-size:0.86rem;color:var(--muted);">API Key তৈরি, মাইক্রোস্টক সমস্যা, অথবা bKash/Nagad লাইসেন্স অ্যাক্টিভেশনের জন্য যেকোনো সময় মেসেজ দিন।</div>
+            <div style="font-weight:800;color:var(--emerald-bright);font-size:1.02rem;">সরাসরি WhatsApp হেল্পলাইন: 01742-800056</div>
+            <div style="font-size:0.86rem;color:var(--muted);">যেকোনো সহযোগিতা, ফ্রি লাইসেন্স কী বা ৫টি ফ্রি API Key নিতে মেসেজ দিন।</div>
           </div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <a class="btn btn-outline btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20need%20help%20creating%20my%20free%20Gemini%20API%20Keys%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
+            <a class="btn btn-outline btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20need%20help%20creating%20my%20free%20Gemini%20API%20Keys%20for%20HKMetaFlow%20Pro%20v3.2." target="_blank" rel="noopener">
               🔑 API Key হেল্প নিন
             </a>
-            <a class="btn btn-wa btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20need%20microstock%20support%20or%20license%20for%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
+            <a class="btn btn-wa btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20need%20support%20for%20HKMetaFlow%20Pro%20v3.2." target="_blank" rel="noopener">
               💬 WhatsApp-এ মেসেজ দিন
             </a>
           </div>
@@ -1264,20 +1477,20 @@
 
       <div class="faq-grid">
         <div class="faq-item">
-          <h3>How do I get my 1 Month FREE Key or Pro License?</h3>
-          <p>Install HKMetaFlow Pro v3.1 to get <strong>100 free files</strong> immediately. First-time users also get a <strong>1-Month Active Pro Key FREE</strong> — send an SMS on WhatsApp (<strong>01742-800056</strong>) to claim it. Paid plans: <strong>৳150/month</strong>, <strong>৳800/year</strong> (save ৳400), or <strong>৳2,000 Lifetime</strong> via bKash/Nagad.</p>
+          <h3>অ্যাপটি কি সত্যিই পুরোপুরি ফ্রি?</h3>
+          <p>হ্যাঁ! <strong>HKMetaFlow Pro v3.2</strong> এখন সম্পূর্ণ ফ্রি (৳0)। <strong>Image Upscaler</strong> ও <strong>Remove BG</strong> কোনো লিমিট ছাড়াই অফলাইনে চলবে। আর <strong>Metadata Pro</strong> ইনস্টল করলেই সাথে সাথে ১০০টি ফাইল ফ্রি পাবেন; এরপরও আনলিমিটেড ফ্রি ব্যবহারের জন্য WhatsApp (<strong>01742-800056</strong>)-এ মেসেজ দিলেই ফ্রি লাইসেন্স কী দেওয়া হবে।</p>
         </div>
         <div class="faq-item">
-          <h3>API Key তৈরি করতে না পারলে বা মাইক্রোস্টকে সমস্যা হলে কী করব?</h3>
-          <p>একদম চিন্তা নেই! অ্যাপের ভেতরেই ১-ক্লিক <strong>Get Key</strong> বাটন আছে, আর না পারলেও WhatsApp-এ (<strong>01742-800056</strong>) নক দিলে আমরাই ফ্রি হেল্প করে আপনার ৫টি ফ্রি API Key সেটআপ করে দেব। পাশাপাশি মাইক্রোস্টকের যেকোনো সমস্যায় সাধ্যের মধ্যে সরাসরি হেল্প পাবেন।</p>
+          <h3>API Key কোথায় পাব বা তৈরি করতে না পারলে কী করব?</h3>
+          <p>অ্যাপের ভেতরে প্রতিটি স্লটের পাশে <strong>Get Key</strong> বাটন আছে। নিজে তৈরি করতে না পারলে বা API নিতে সমস্যা হলে WhatsApp (<strong>01742-800056</strong>)-এ মেসেজ দিন—আমরা ফ্রি গাইড করে আপনার ৫টি ফ্রি Gmail API Key সেটআপ করে দেব।</p>
         </div>
         <div class="faq-item">
-          <h3>Will I lose my license if I reinstall Windows?</h3>
-          <p>No. HKMetaFlow Pro binds your license to your physical motherboard &amp; CPU Hardware ID, so your Machine ID stays the same even after formatting or reinstalling Windows.</p>
+          <h3>পুরোনো v3.0 / v3.1 থেকে v3.2-এ আপডেট করলে কি এরর বা ডেটা লস হবে?</h3>
+          <p>না। নতুন ইনস্টলারটি আগের একই AppId ব্যবহার করে, পুরোনো অ্যাপ ও হেল্পার প্রসেস নিজে থেকেই বন্ধ করে এবং <em>Folder Exists</em> ওয়ার্নিং ছাড়াই ইনস্টল হয়। আপনার সেভ করা ৫টি API Key ও লাইসেন্স আগের মতোই সুরক্ষিত থাকে।</p>
         </div>
         <div class="faq-item">
-          <h3>How do future updates &amp; 8-format support work?</h3>
-          <p>v3.1 supports <strong>JPG, PNG, EPS, AI, SVG, MP4, MOV &amp; MKV</strong> with 5-slot unlimited Gmail API switching. Whenever a new version releases, click <strong>Update Now</strong> inside the app and it upgrades automatically while keeping your API keys &amp; license safe.</p>
+          <h3>Image Upscaler ও Remove BG চালাতে কি API বা ইন্টারনেট লাগে?</h3>
+          <p>শুধু প্রথমবার ওয়ান-ক্লিক <strong>Install Engine</strong> ডাউনলোডের সময় ইন্টারনেট লাগে। এরপর দুটি মডিউলই ১০০% অফলাইনে চলে—কোনো Gemini API ক্রেডিট বা লিমিট খরচ হয় না।</p>
         </div>
       </div>
     </div>
@@ -1287,15 +1500,15 @@
   <footer>
     <div class="container foot-wrap">
       <div>
-        <div style="font-weight:800;font-size:1rem;">HKMetaFlow Pro v3.1</div>
-        <div class="foot-note">© 2026 Hridoy Khan. All rights reserved. • WhatsApp Support: <strong style="color:var(--emerald-bright);">01742-800056</strong></div>
+        <div style="font-weight:800;font-size:1rem;">HKMetaFlow Pro Studio v3.2 — 100% Free</div>
+        <div class="foot-note">© 2026 Hridoy Khan. All rights reserved. • WhatsApp Support &amp; API Help: <strong style="color:var(--emerald-bright);">01742-800056</strong></div>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a class="btn btn-wa btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20need%20help%20with%20HKMetaFlow%20Pro%20v3.1." target="_blank" rel="noopener">
+        <a class="btn btn-wa btn-sm" href="https://wa.me/8801742800056?text=Hello%20Hridoy%2C%20I%20need%20help%20with%20HKMetaFlow%20Pro%20v3.2." target="_blank" rel="noopener">
           WhatsApp Support
         </a>
-        <a class="btn btn-primary btn-sm dl-trigger" href="https://www.dropbox.com/scl/fi/6zixcs1uv0mgbjo009pun/HKMetaFlow_Pro_v3.1_Setup.exe?rlkey=44a3dz8knemff5c9lo4cqtbaj&st=40x0hi7v&dl=1">
-          ⬇ Download v3.1
+        <a class="btn btn-primary btn-sm dl-trigger" href="https://www.dropbox.com/scl/fi/veac80ri9ltyuj3d9gf1d/HKMetaFlow_Pro_v3.2_Setup.exe?rlkey=scmivmk888g36555alau7apmu&st=d0e1toal&dl=1">
+          ⬇ Download v3.2
         </a>
       </div>
     </div>
@@ -1308,12 +1521,12 @@
 
   <!-- Download Toast -->
   <div class="toast" id="dlToast">
-    ⬇ Starting direct download of HKMetaFlow_Pro_v3.1_Setup.exe...
+    ⬇ Starting direct download of HKMetaFlow_Pro_v3.2_Setup.exe...
   </div>
 
   <script>
     // =========================================================================
-    // LIVE WEBSITE VISITORS & TOTAL DOWNLOADS COUNTER (Dual-API + Safe Cache)
+    // LIVE WEBSITE VISITORS & TOTAL DOWNLOADS COUNTER (Preserves v3 history!)
     // =========================================================================
     const COUNTER_NS = "hkmetaflow-pro-v3";
     const VISITOR_KEY = "visitors";
@@ -1339,7 +1552,6 @@
     }
 
     async function readOrHitCounter(key, increment) {
-      // Primary: CounterAPI.dev
       const primaryUrl = increment
         ? `https://api.counterapi.dev/v1/${COUNTER_NS}/${key}/up`
         : `https://api.counterapi.dev/v1/${COUNTER_NS}/${key}`;
@@ -1351,7 +1563,6 @@
         }
       } catch (_e1) {}
 
-      // Fallback: Abacus Counter API
       const backupUrl = increment
         ? `https://abacus.jasoncameron.dev/hit/${COUNTER_NS}/${key}`
         : `https://abacus.jasoncameron.dev/get/${COUNTER_NS}/${key}`;
@@ -1363,7 +1574,6 @@
         }
       } catch (_e2) {}
 
-      // Local fallback if user is offline / adblocker blocks counter APIs
       const cached = parseInt(localStorage.getItem("hkmf_cache_" + key) || "0", 10);
       const nextVal = increment ? cached + 1 : cached;
       localStorage.setItem("hkmf_cache_" + key, String(nextVal));
@@ -1397,6 +1607,15 @@
         });
       });
     });
+
+    // Graceful Screenshot Fallback if a file isn't uploaded yet
+    function handleImgFallback(imgEl, filename) {
+      const wrap = imgEl.parentElement;
+      if (!wrap) return;
+      wrap.style.cursor = "default";
+      wrap.onclick = null;
+      wrap.innerHTML = `<div class="shot-fallback">Preview image <code>${filename}</code> not uploaded yet.<br/>Place it next to <code>index.html</code> to display automatically.</div>`;
+    }
 
     // Lightbox Preview
     function openLightbox(src, altText) {
